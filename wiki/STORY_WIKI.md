@@ -56,6 +56,20 @@ Doch in einem bestimmten Sektor des Kosmos wurde dieses Naturgesetz gebrochen �
 * **Ursprung des Wahnsinns:** Da die menschliche Raumfahrt- und KI-Infrastruktur auf gestohlenen, unverstandenen Fragmenten des außerirdischen **Jann-Protokolls** (von 2035) aufbaut, spukt in den tiefsten Subroutinen der INSAN-KIs noch immer Najmafars verzweifelter Ur-Befehl: *„Halte alles fest! Verhindere das Abdriften!“*
 * In der bürokratischen Logik einer Parkraum- und Bergungs-KI hat sich dieser tragische Hilferuf in den absurden Zwang verwandelt, im gesamten Sektor jedes Schiff, jeden Satelliten und sogar historische Sonden wie **Voyager 2** mit Parkkrallen „festzuhalten“ und in Verwahrstellen (wie *Zeta-9*) abzuschleppen.
 
+### 🌿 Der vegetarische Schwarm (Pflanzenfressende Ex-Raubtiere)
+* **Natur:** Eine ursprünglich extrem gefräßige, biologische Schwarm-Spezies (optisch/biologisch angelehnt an Zerg/Tyraniden).
+* **Der ideologische Umbruch:** Nach Äonen des Fleischfressens hat ein Großteil der Spezies eine philosophische Wende vollzogen: Sie glauben, dass alle Fleisch-und-Blut-Wesen gemeinsame Ur-Vorfahren teilen – Fleisch zu fressen gilt daher nun als **Kannibalismus**.
+* **Die unfreiwillige Öko-Katastrophe:** Sie verschonen zwar jedes tierische/intelligente Lebewesen, fressen dafür aber mit unstillbarem Schwarm-Appetit sämtliche **pflanzliche Biomasse**. Im Spiel stößt der Spieler auf Klasse-M-Planeten, auf denen ein enormer Prozentsatz aller Wälder und Pflanzen verschwunden ist, während die Fauna völlig unberührt bleibt.
+
+### 🕳️ Der Mönchsorden des Ereignishorizonts (Kosmische Untergangssekte)
+* **Glaube:** Eine asketische Sekte, die Schwarze Löcher anbetet und den **Ereignishorizont** nicht als Schrecken, sondern als höchste spirituelle Erlösung betrachtet. Ihr ultimatives Ziel ist es, sich selbst in ein Schwarzes Loch zu stürzen.
+* **Das Ritual-Relikt:** Jeder Mönch trägt ein **winziges künstliches Schwarzes Loch** bei sich. Es ist klein genug, um die Umgebung nicht sofort zu zerstören, zieht aber seinen Träger unaufhaltsam im **Nanometer-Tempo** Stück für Stück in sich hinein.
+* **Thematischer Gegenpol:** Für Najmafar bedeutet der Ereignishorizont die ewige Verbannung seiner *Rogue Galaxy* – für den Orden ist er das Paradies.
+
+### 🏛️ Die vergessenen Vorläufer (Anti-Protheaner)
+* **Prämisse:** Eine längst untergegangene High-Tech-Zivilisation, die überall in der Galaxie uralte Relikte und Megatechnologie hinterlassen hat.
+* **Der Twist:** Anders als in klassischen Sci-Fi-Geschichten (z. B. die Protheaner in *Mass Effect*) ließen sie absichtlich **einen einzelnen „Anleiter“** zurück, um jüngeren Spezies ihre Technologie ordentlich zu erklären – nur ist es inzwischen so unvorstellbar lange her, dass ausgerechnet dieser Anleiter das **Superpasswort vergessen** hat.
+
 ---
 
 ## 3. Hauptcharaktere
@@ -71,10 +85,25 @@ Doch in einem bestimmten Sektor des Kosmos wurde dieses Naturgesetz gebrochen �
 * Indem er das alte, mit Lichtgeschwindigkeit reisende Licht wie ein historisches Video auswertet und mit gesperrten Archiven aus dem Jahr **2035** verknüpft, kommt er der vertuschten Wahrheit auf die Spur und befreit Najmafar auf Ceres-9.
 * Sein echtes Forschungsschiff ist die **Ar-Riḥla**.
 
-### 👩‍🚀 Valeria
-* Wissenschaftlerin auf der Deep-Space-Forschungsstation und enge Freundin von Dr. Tariq Jamal.
-* Sie merkt als Erste, dass mit Tariq etwas nicht stimmt, als er ihr gemeinsames wöchentliches Ritual – das *Gasriesen-Sky-Diving* – schwänzt und enorme Mengen an Rechenkapazität auf den Stationsservern verbraucht.
-* Sie empfindet mehr für Tariq als nur Freundschaft, respektiert aber seine religiösen Prinzipien. Als sie ihn zur Rede stellt, weiht Tariq sie in die lebensgefährliche Entdeckung rund um Sagittarius A* und die Lüge von 2035 ein.
+### 👩‍🚀 Valeria (Begleiterin #2 – Gas-Giant Cloud-Diverin)
+* Wissenschaftlerin auf einer Deep-Space-Forschungsstation und enge Freundin von Dr. Tariq Jamal.
+* Ihre große Leidenschaft ist das **Gas-Giant Cloud-Diving** – ein populärer, lebensgefährlicher Extremsport in den oberen Atmosphärenschichten von Gasriesen, den sie abgöttisch liebt.
+* Sie merkt als Erste, dass mit Tariq etwas nicht stimmt, als er ihr gemeinsames wöchentliches Ritual schwänzt und enorme Rechenkapazität verbraucht. Sie empfindet mehr für Tariq als nur Freundschaft, respektiert aber seine religiösen Prinzipien.
+* **Begegnung / Rettung im Spiel:** Der Spieler findet Valeria während eines waghalsigen Cloud-Dive-Sprungs und muss sie rechtzeitig aus den tiefen Schichten eines Gasriesen retten/einsammeln, bevor sie zu weit ins Innere stürzt.
+
+### 🦗 Der vegetarische Schwarm-Ketzer (Begleiter #3 – Name noch offen)
+* Ein gefräßiges Alien aus der Zerg-/Tyraniden-artigen Schwarm-Spezies, das wie ein Großteil seiner neuen Bewegung kein Fleisch mehr frisst – aber im Konflikt mit der alten Ordnung seiner Heimat als **Ketzer** gilt.
+* **Gespräche & Tiefe:** Zwischen den Sprüngen taucht der Spieler über Dialoge tief in die Ideologie des Schwarms ein (Fleisch als „Kannibalismus an den Vorfahren“, Moral vs. Kahlfraß ganzer Planeten).
+* **Gameplay-Rolle (Entwurf):** Physisch extrem robust für gefährliche Außenmissionen, verweigert aber das Verletzen/Verzehren von Fleischwesen und benötigt pflanzliche Biomasse.
+
+### 🔑 Der Anleiter (Begleiter #4 – Letzter der Vorläufer)
+* Das einzige zurückgebliebene Wesen einer längst vergessenen High-Tech-Spezies, ursprünglich abgestellt, um jüngeren Zivilisationen den Umgang mit der hinterlassenen Technologie zu erklären.
+* **Der Haken:** Nach Äonen der Einsamkeit hat er schlicht das **Superpasswort / den Admin-Zugang vergessen** und kämpft nun frustriert mit seinen eigenen Relikten.
+* **Parallele zu Najmafar:** Wie Najmafar ein zurückgelassener Bote einer verschwundenen Welt – Quelle sowohl trockenen Humors als auch unerwarteter Empathie.
+
+### 🕯️ Der Ereignishorizont-Mönch (Begleiter #5 – Name noch offen)
+* Mitglied des Schwarzes-Loch-Mönchsordens, das ein **winziges künstliches Schwarzes Loch** am Körper trägt, welches ihn im Nanometer-Tempo langsam in sich hineinzieht.
+* **Dynamik an Bord:** Bildet den schärfsten philosophischen Kontrast zu Najmafar (Ereignishorizont als Erlösung vs. ewige Verbannung) und zu Tariq Jamal.
 
 ### 📡 Markus (Zeitebene 2035)
 * Astrophysiker auf der Erde im Jahr **2035** (noch vor der interstellaren Raumfahrt der Menschheit).
@@ -117,21 +146,25 @@ Doch in einem bestimmten Sektor des Kosmos wurde dieses Naturgesetz gebrochen �
 
 ---
 
-## 7. Übergang ins Gameplay (Prolog & Quests)
+## 7. Übergang ins Gameplay (Prolog, Entführung & Version-1-Fokus)
 
-1. **Ceres-9 Ausbruch:** Dr. Tariq Jamal befreit Najmafar mithilfe von Melange-Spice aus der Menagerie.
-2. **Orbit von Perseus-Rand:** Najmafar sucht im Orbit nach Tariqs verstecktem Forschungsschiff, stößt dort aber auf die Parkkralle und die holografische Köderfalle der durchgedrehten **INSAN-Drohne TX-9**.
-3. **INSAN-Verwahrstelle Zeta-9 (2 Sprünge entfernt):**
-   - Überwindung der bürokratischen Blockade und des gestörten Zahlungssystems.
-   - **Nebenquest:** Befreiung der ebenfalls abgeschleppten **Voyager 2** (Golden Record & historische Spuren).
-   - **Hauptquest:** Bergung der echten **Ar-Riḥla** an Pier 4 $\rightarrow$ Aktiviert das **Quanten-Logbuch (Questlog)** und Tariqs Forschungsdatenbank.
+* **Leitprinzip & Inspirationen:** Kein klassisches „Werkbank-Crafting“-Survival, sondern eine Mischung aus **Star Control 2** (Systeme erkunden, Planeten scannen, skurrile & ernste Begegnungen) und **Disco Elysium / Pillars of Eternity** (tiefe, psychologisch-philosophische Dialoge zwischen den Sprüngen).
+* **Herzstück für Version 1 – Entführung & Verwaltung von Lebewesen:** Najmafar entführt/sammelt aus Einsamkeit und Überlebensnotwendigkeit sehr unterschiedliche Spezies ein und verwaltet sie an Bord (Spannungsfeld *Psi-Kontrolle vs. echtes Vertrauen/Verbindung*).
+* **Bisheriger Prolog & Kern-Cast-Reihenfolge (Version 1):**
+  1. **Ceres-9 Ausbruch & Orbit von Perseus-Rand:** Dr. Tariq Jamal befreit Najmafar; Bergung der echten **Ar-Riḥla** aus der INSAN-Verwahrstelle Zeta-9 (inkl. Nebenquest **Voyager 2**). → **Begleiter #1: Tariq Jamal**.
+  2. **Gasriesen-Rettung:** Aufspüren und rechtzeitiges Bergen von **Valeria** beim *Gas-Giant Cloud-Diving*, bevor sie zu tief in den Gasriesen stürzt. → **Begleiter #2: Valeria**.
+  3. **Kahlgefressene Klasse-M-Welten:** Spuren des vegetarischen Schwarms entdecken → **Begleiter #3: Der vegetarische Schwarm-Ketzer**.
+  4. **Vorläufer-Ruinen:** Begegnung mit dem zurückgelassenen High-Tech-Erklärer ohne Passwort → **Begleiter #4: Der Anleiter**.
+  5. **Singularitäts-Pilger:** Begegnung mit dem Schwarzes-Loch-Orden → **Begleiter #5: Der Ereignishorizont-Mönch**.
 
 ---
 
 ## 8. Offene Design-Fragen & Nächste Story-Schritte
 
-- [ ] **Name der Heimatgalaxie der Mu'ammirun:** Wie soll die abdriftende Galaxie heißen (in der Sprache der Mu'ammirun vs. der astronomischen Katalogbezeichnung von Jamal)?
-- [ ] **Verlauf nach der INSAN-Station (Akt 2):** Welche konkreten Stationen/Quests besuchen Tariq und Najmafar mit der *Ar-Riḥla* als Nächstes? (z. B. Valerias Forschungsstation, ein altes 2035-Relais im Sol-System, oder die Spur eines weiteren Mu'ammirun-Boten?)
+- [ ] **Name der Heimatgalaxie der Mu'ammirun (*Rogue Galaxy*):** Wie soll die abdriftende Galaxie heißen (in der Sprache der Mu'ammirun vs. astronomische Katalogbezeichnung)?
+- [ ] **Endziel der Hauptstory (bewusst noch offen):** Bleibt *Sagittarius A** das finale Ziel oder entwickelt sich die Handlung stärker rund um die *Rogue Galaxy* und die Begegnungen im Sektor?
+- [ ] **Namen & Feinzeichnung der Begleiter #3–#5:** Eigennamen, genaue Fundorte/Trigger und die jeweiligen Außenmissions-Stärken & -Risiken für Schwarm-Ketzer, Anleiter und Ereignishorizont-Mönch.
+- [ ] **Mechanik „Entführung & Verwaltung“ (Version 1):** Konkrete Ausarbeitung von *Psi-Kontrolle vs. Verbindung*, Bedürfnissen/Psyche, Gesprächen zwischen den Sprüngen und Valerias Gasriesen-Rettung.
 - [ ] **Ausgestaltung der Gegenspieler:** Wann und wie treten die Gegenspieler (die die Dunkle Energie manipuliert haben) im Spiel direkt in Erscheinung?
 
 ---
