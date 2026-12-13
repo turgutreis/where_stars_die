@@ -6,33 +6,32 @@
 ---
 
 ## 📑 Inhaltsverzeichnis
-1. [Kosmische Grundprämisse: Expansion, Verbannung & Vollbremsung](#1-kosmische-grundprämisse-expansion-verbannung--vollbremsung)
+1. [Kosmische Grundprämisse: Die Rogue Galaxy & Der Ereignishorizont](#1-kosmische-grundprämisse-die-rogue-galaxy--der-ereignishorizont)
 2. [Völker, Fraktionen & Entitäten](#2-völker-fraktionen--entitäten)
 3. [Hauptcharaktere](#3-hauptcharaktere)
 4. [Chronologie & Zeitebenen (1859 – 2035 – Gegenwart)](#4-chronologie--zeitebenen-1859--2035--gegenwart)
 5. [Schlüsselbegriffe & Technologien (Glossar)](#5-schlüsselbegriffe--technologien-glossar)
 6. [Philosophische & Theologische Leitgedanken](#6-philosophische--theologische-leitgedanken)
-7. [Übergang ins Gameplay (Prolog & Quests)](#7-übergang-ins-gameplay-prolog--quests)
+7. [Übergang ins Gameplay (Prolog, Entführung & Version-1-Fokus)](#7-übergang-ins-gameplay-prolog-entführung--version-1-fokus)
 8. [Offene Design-Fragen & Nächste Story-Schritte](#8-offene-design-fragen--nächste-story-schritte)
 9. [Archiv: Original Zero Draft (Ungekürzte Rohfassung)](#9-archiv-original-zero-draft-ungekürzte-rohfassung)
 
 ---
 
-## 1. Kosmische Grundprämisse: Expansion, Verbannung & Vollbremsung
+## 1. Kosmische Grundprämisse: Die Rogue Galaxy & Der Ereignishorizont
 
-Im Universum gilt der **Zweite Hauptsatz der Thermodynamik**: Alles strebt der Entropie und dem Wärmetod (*The Big Freeze*) entgegen. Nach bisheriger menschlicher Annahme würden Milchstraße und Andromeda erst in rund 5 Milliarden Jahren verschmelzen, und erst in 150 Milliarden Jahren würde die Dunkle Energie alle anderen Galaxien hinter den kosmologischen Ereignishorizont treiben, bis kein Lichtstrahl mehr den Abgrund überwinden kann.
+Im Universum gilt der **Zweite Hauptsatz der Thermodynamik**: Alles strebt der Entropie und dem Wärmetod (*The Big Freeze*) entgegen. Nach bisheriger menschlicher Annahme würden erst in etwa 150 Milliarden Jahren ferne Galaxien durch die Dunkle Energie hinter den kosmologischen Ereignishorizont getrieben werden, bis kein Lichtstrahl mehr den Abgrund überwinden kann.
 
-Doch in einem bestimmten Sektor des Kosmos wurde dieses Naturgesetz gebrochen – durch ein Zusammenspiel aus **gezielter Verbannung (Gaspedal)** und **verzweifelter Gegenwehr (Vollbremsung)**:
+Doch für eine bestimmte Galaxie geschieht dieses Schicksal **viel schneller als gedacht** – ausgelöst durch eine gezielte kosmische Verbannung:
 
-### A. Das Gaspedal (Die künstliche Rotverschiebung)
-* Eine ferne Galaxie – die Heimat der **Mu'ammirun** – driftet nicht auf natürliche Weise ab, sondern wird durch künstlich verstärkte Dunkle Energie mit rasender Geschwindigkeit auf den kosmischen Ereignishorizont zugestoßen.
-* Wie ein Planet, der aus dem Orbit seines Sonnensystems geschleudert wird, droht diese Galaxie für immer hinter dem Horizont zu verschwinden: Ab diesem Punkt dehnt sich der Raum dazwischen schneller aus als das Licht ($v > c$). Kein Licht, keine Wärme, kein Gedanke und kein Reisender kann die Grenze je wieder überqueren – ewige kosmische Einzelhaft.
+### A. Die Rogue Galaxy (Künstliche Rotverschiebung)
+* Eine ferne Galaxie – die Heimat der **Mu'ammirun** – driftet nicht auf natürliche Weise ab, sondern wird durch künstlich verstärkte Dunkle Energie mit rasender Geschwindigkeit auf den kosmologischen Ereignishorizont zugestoßen.
+* Wie ein Planet, der aus seinem Sonnensystem geschleudert wird, droht diese **Rogue Galaxy** für immer in der Dunkelheit zu verschwinden: Sobald sie den Horizont überschreitet, dehnt sich der Raum dazwischen schneller aus als das Licht ($v > c$). Kein Licht, keine Wärme, kein Gedanke und kein Reisender kann die Grenze je wieder überqueren – ewige kosmische Einzelhaft.
 
-### B. Die Vollbremsung / „Die Verlangsamung“ (Blauverschiebung & Gammablitze)
-* Um diesem Schicksal zu entgehen, sandten die Mu'ammirun Dutzende Boten in benachbarte Galaxien und Cluster (darunter die Milchstraße) aus, bevor sich das Fenster schloss.
-* **Ihr Plan:** Supermassereiche Schwarze Löcher (wie **Sagittarius A*** im Zentrum der Milchstraße) gezielt zu überladen und die Sternenbildung zu forcieren, um durch gewaltige Masse und Gravitation einen **Anker** gegen die Dunkle Energie zu werfen – und die Ausdehnung des Raumes lokal abzubremsen (**„Die Verlangsamung“**).
-* **Die Katastrophe:** Als die ausgesandten Boten feststellten, dass ihre Heimatgalaxie bereits zu weit entfernt war und kein Lebenszeichen mehr zurückkam, verfielen viele in tiefe Agonie. Einige stürzten sich in Sonnen; andere (wie der Bote bei Sagittarius A*) trieben die Manipulation in blinder Verzweiflung zu weit.
-* Die Bremsung geriet außer Kontrolle: Eine **gravitative Schockwelle**, extreme Raumzeit-Dissonanzen, Superflares und tödliche **Gammablitze** rollen nun wie ein intergalaktischer Tsunami aus dem Zentrum der Milchstraße auf die bewohnten Welten zu.
+### B. Die ausgesandten Boten & das psionische Echo
+* Bevor sich das Fenster schloss, sandten die Mu'ammirun Dutzende Boten (darunter **Najmafar** und seinen Bruder) in benachbarte Galaxien und Cluster wie die Milchstraße aus, um Hilfe zu finden, Verbündete aufzubauen und einen Weg gegen das Verschwinden ihrer Heimat zu suchen.
+* **Die Verzweiflung der Boten:** Als der Kontakt zur abdriftenden Heimatgalaxie abriss und kein Lebenszeichen mehr zurückkam, verfielen viele Boten in tiefe Einsamkeit und Agonie. Einige stürzten sich in Sonnen; andere sandten immer verzweifeltere **psionische Wellen** durch die Milchstraße.
+* **Ungeahnte Kettenreaktionen:** Jede Spezies der Milchstraße reagierte völlig anders auf diese psionischen Echos – sie legten auf der Erde den Grundstein für das **Jann-Protokoll (2035)**, weckten bei einem gefräßigen Raubtier-Schwarm plötzlich Telepathie und Veganismus, und brachten sogar Pilger der *Children of Event Horizon* vom Kurs ab.
 
 ---
 
@@ -56,19 +55,31 @@ Doch in einem bestimmten Sektor des Kosmos wurde dieses Naturgesetz gebrochen �
 * **Ursprung des Wahnsinns:** Da die menschliche Raumfahrt- und KI-Infrastruktur auf gestohlenen, unverstandenen Fragmenten des außerirdischen **Jann-Protokolls** (von 2035) aufbaut, spukt in den tiefsten Subroutinen der INSAN-KIs noch immer Najmafars verzweifelter Ur-Befehl: *„Halte alles fest! Verhindere das Abdriften!“*
 * In der bürokratischen Logik einer Parkraum- und Bergungs-KI hat sich dieser tragische Hilferuf in den absurden Zwang verwandelt, im gesamten Sektor jedes Schiff, jeden Satelliten und sogar historische Sonden wie **Voyager 2** mit Parkkrallen „festzuhalten“ und in Verwahrstellen (wie *Zeta-9*) abzuschleppen.
 
-### 🌿 Der vegetarische Schwarm (Pflanzenfressende Ex-Raubtiere)
+### 🌿 Der vegane Schwarm (Pflanzenfressende Ex-Raubtiere)
 * **Natur:** Eine ursprünglich extrem gefräßige, biologische Schwarm-Spezies (optisch/biologisch angelehnt an Zerg/Tyraniden).
-* **Der ideologische Umbruch:** Nach Äonen des Fleischfressens hat ein Großteil der Spezies eine philosophische Wende vollzogen: Sie glauben, dass alle Fleisch-und-Blut-Wesen gemeinsame Ur-Vorfahren teilen – Fleisch zu fressen gilt daher nun als **Kannibalismus**.
-* **Die unfreiwillige Öko-Katastrophe:** Sie verschonen zwar jedes tierische/intelligente Lebewesen, fressen dafür aber mit unstillbarem Schwarm-Appetit sämtliche **pflanzliche Biomasse**. Im Spiel stößt der Spieler auf Klasse-M-Planeten, auf denen ein enormer Prozentsatz aller Wälder und Pflanzen verschwunden ist, während die Fauna völlig unberührt bleibt.
+* **Der ideologische Umbruch (Ausgelöst durch die Psi-Wellen):** Der Sinneswandel entstand nicht zufällig, sondern durch die anhaltenden **psionischen Wellen von Najmafars Geschwistern**. Jede Spezies reagiert anders auf diese Resonanz – beim Schwarm weckte sie plötzlich **Telepathie**. Zum ersten Mal spürten die Raubtiere, dass ihre Beute fühlende, empfindende Wesen sind. Vielen verging schlagartig der Appetit; daraus wuchs die Überzeugung, dass alle Fleisch-und-Blut-Wesen gemeinsame Ur-Vorfahren teilen und Fleisch zu essen daher **Kannibalismus** sei. Als ein Einzelner begann, Pflanzen und Biomasse zu fressen, brach zunächst ein Bürgerkrieg mit den alten Fleischfressern aus – bis fast der gesamte Schwarm erkannte, dass Pflanzen überraschend gut schmecken.
+* **Die unfreiwillige Öko-Katastrophe:** Was moralisch als Segen begann, wurde ökologisch zum Fluch. Der Schwarm verschont zwar jedes tierische und intelligente Lebewesen, frisst dafür aber mit unstillbarem Appetit ganze **Klasse-M-Planeten kahl**. Im Spiel stößt man auf Welten, auf denen dichte Wälder und Dschungel nahezu verschwunden sind, während die Fauna völlig unberührt bleibt – und der Schwarm sucht nun verzweifelt nach neuen grünen Welten.
+* **Reaktionen der Galaxie (Zwei Fraktionen):**
+  * *Botanische Lösung:* Forscher und Biologen errichteten riesige, genmanipulierte **Garten- und Botanik-Stationen**, um den gigantischen Pflanzenhunger des Schwarms friedlich zu steuern.
+  * *Radikale Abwehr:* Eine andere Fraktion setzte aggressive **Pflanzenschutz- und Vernichtungsmittel** ein, um den Schwarm fernzuhalten. Für die Flora wirkte es – für die Schwarm-Wesen jedoch war es eine Katastrophe: Die Chemikalien machten sie **unfruchtbar** und bedrohen nun ihr Fortbestehen.
+* **Fundort im Spiel:** Ein gefangenes Exemplar dieser Spezies wird vom Spieler auf einer **Forschungsstation** gefunden, auf der Experimente an ihm durchgeführt werden.
 
-### 🕳️ Der Mönchsorden des Ereignishorizonts (Kosmische Untergangssekte)
-* **Glaube:** Eine asketische Sekte, die Schwarze Löcher anbetet und den **Ereignishorizont** nicht als Schrecken, sondern als höchste spirituelle Erlösung betrachtet. Ihr ultimatives Ziel ist es, sich selbst in ein Schwarzes Loch zu stürzen.
-* **Das Ritual-Relikt:** Jeder Mönch trägt ein **winziges künstliches Schwarzes Loch** bei sich. Es ist klein genug, um die Umgebung nicht sofort zu zerstören, zieht aber seinen Träger unaufhaltsam im **Nanometer-Tempo** Stück für Stück in sich hinein.
-* **Thematischer Gegenpol:** Für Najmafar bedeutet der Ereignishorizont die ewige Verbannung seiner *Rogue Galaxy* – für den Orden ist er das Paradies.
+### 🕳️ Children of Event Horizon (Der Mönchsorden des Ereignishorizonts)
+* **Glaube & Natur:** Eine asketische, kosmische Untergangssekte, die Schwarze Löcher anbetet und den **Ereignishorizont** nicht als Schrecken, sondern als höchste spirituelle Erlösung betrachtet. Ihr ultimatives Ziel ist es, sich in ein Schwarzes Loch zu stürzen. Biologisch/energetisch nähren sie sich von der Energie des Ereignishorizonts – buchstäblich vom **Zerreißen des Lichts**, wenn es von einem Schwarzen Loch angezogen wird.
+* **Das Ritual-Relikt:** Jeder Mönch trägt ein **winziges künstliches Schwarzes Loch** bei sich. Es ist klein genug, um seine Umgebung nicht sofort zu zerstören, zieht aber seinen Träger unaufhaltsam im **Nanometer-Tempo** Stück für Stück in sich hinein.
+* **Der große Plot-Twist:** Dieser Orden gehört zu genau jenem Volk (bzw. derselben Ideologie), das Najmafars Heimatgalaxie (*Rogue Galaxy*) hinter den Ereignishorizont verbannt – **aber Najmafar weiß das anfangs nicht!** Für Najmafar bedeutet der Ereignishorizont ewige Verbannung, für den Mönch das Paradies.
+* **Fundort im Spiel:** Durch die psionischen Wellen ist ein Mönch vom Kurs abgekommen und viel zu nah an einem **extrem hellen Stern** gestrandet. Die intensive Strahlung schwächt und tötet ihn langsam, sodass ihm die Energie fehlt, um zu einem Ereignishorizont zurückzukehren – hier kommt der Spieler ins Spiel.
 
-### 🏛️ Die vergessenen Vorläufer (Anti-Protheaner)
-* **Prämisse:** Eine längst untergegangene High-Tech-Zivilisation, die überall in der Galaxie uralte Relikte und Megatechnologie hinterlassen hat.
-* **Der Twist:** Anders als in klassischen Sci-Fi-Geschichten (z. B. die Protheaner in *Mass Effect*) ließen sie absichtlich **einen einzelnen „Anleiter“** zurück, um jüngeren Spezies ihre Technologie ordentlich zu erklären – nur ist es inzwischen so unvorstellbar lange her, dass ausgerechnet dieser Anleiter das **Superpasswort vergessen** hat.
+### 🏛️ Die vergessenen Vorläufer & „Big Trash“ (Anti-Protheaner)
+* **Prämisse:** Eine längst untergegangene High-Tech-Zivilisation, die überall in der Galaxie uralte Relikte und Megatechnologie hinterlassen hat. Ihre noch aktiven Überbleibsel verursachen in vielen Sektoren **lokale Schwerkraft-Anomalien**, mit denen der Spieler erstmals direkt interagieren kann.
+* **Der Twist („Die Anleiter“):** Anders als in klassischen Sci-Fi-Geschichten (wie den Protheanern in *Mass Effect*) ließen die Vorläufer absichtlich einige **„Anleiter“** zurück, um jüngeren Spezies den sicheren Umgang mit ihrer Technologie zu erklären. Nur ist es inzwischen so unvorstellbar lange her, dass ausgerechnet unser Anleiter das **Superpasswort vergessen** hat – und die Wissensdatenbanken über die Äonen so gewaltig und komplex wurden, dass spätere Generationen sie schlicht nicht mehr verarbeiten konnten.
+* **Big Trash (Der interstellare Müllhaufen):** Die zentrale Mega-Wissensstruktur der Vorläufer (in der sich auch Aufzeichnungen über die **Mu'ammirun**, Najmafar und seinen Bruder befinden) wurde von den durchgeknallten **INSAN-Drohnen** fälschlicherweise als „Weltraummüll“ klassifiziert und auf einen mehrere Lichtjahre großen Müllcluster namens **Big Trash** geschleppt. Von weitem wirkt *Big Trash* wie eine gigantische Raumstruktur – tatsächlich steckt dort unermessliche High-Tech im Schrott, die sich nur niemand die Mühe macht herauszuholen.
+* **Fundort im Spiel:** Der Spieler begegnet einem Vorläufer-Anleiter, der frustriert bei einer **Schrott-Recycling-Organisation** am Rand von *Big Trash* arbeitet.
+
+### 🌍 Das Schicksal der Erde
+* Dank der Daten, die Najmafar über seine psionischen Wellen (1859, 1971, 2035) an die Menschheit sandte, entwickelten die Menschen rasch fortschrittliche Antriebe, verließen die Erde und gründeten zahlreiche Kolonien.
+* **Der vergessene Preis:** Durch den überhasteten Raumfahrt-Boom wurde der Erdorbit derart extrem mit alten Satelliten, Trümmern und Weltraumschrott zugemüllt (*Kessler-Syndrom* im Extrem), dass ein Flug zur Erde oder von ihr weg heute fast einem **Himmelfahrtskommando** gleicht. Der Schrottgürtel hat buchstäblich den Himmel verdunkelt.
+* **Die ironische Pointe:** Einen einzigen positiven Nebeneffekt hatte die verdunkelte Atmosphäre immerhin – **die Erderwärmung wurde dadurch aufgehalten.**
 
 ---
 
@@ -76,12 +87,12 @@ Doch in einem bestimmten Sektor des Kosmos wurde dieses Naturgesetz gebrochen �
 
 ### 🧬 Najmafar (Spieler-Charakter / Bote der Mu'ammirun)
 * Einer der ausgesandten Boten der Mu'ammirun, der im äußeren Spiralarm der Milchstraße (*Perseus-Rand*, nahe dem Sol-Sektor) stationiert war.
-* Als er merkte, dass sein Bruder im galaktischen Zentrum (Sagittarius A*) die Kontrolle über die Bremsung verliert, versuchte Najmafar nicht, sich in eine Sonne zu stürzen. Stattdessen sandte er über Jahrzehnte (1859, 1971, 2035) das adaptive **Jann-Protokoll** zur Erde, um die Menschheit technologisch aufzubauen, damit sie ihm und seinem Bruder helfen kann.
+* Als der Kontakt zu seiner abdriftenden Heimatgalaxie (*Rogue Galaxy*) und zu seinem Bruder abzubrechen drohte, gab Najmafar nicht auf. Statt sich wie andere Boten in eine Sonne zu stürzen, sandte er über Jahrzehnte (1859, 1971, 2035) das adaptive **Jann-Protokoll** zur Erde, um die Menschheit technologisch aufzubauen, damit sie ihm helfen kann – und um nicht länger allein zu sein.
 * Von diesen gewaltigen Übertragungen völlig geschwächt, wurde er von Sammlern eingefangen und als exotisches Ausstellungsstück in der intergalaktischen Menagerie auf **Ceres-9** eingesperrt – bis Dr. Tariq Jamal ibn Battūta ihn befreit.
 
 ### 👨‍🔬 Dr. Tariq Jamal ibn Battūta
 * Quantenphysiker und Raumfahrer in der Zukunft. Ein prinzipientreuer *Muslim in Space*, der auch in den Tiefen des Alls an seinen Werten und seinem Glauben an den Schöpfer festhält.
-* Er entdeckt auf seinem Quantencomputer die unmögliche Kombination aus extremer Rotverschiebung (die weggestoßene Galaxie) und der näherrollenden gravitativen Vollbremsung aus Richtung Sagittarius A*.
+* Er entdeckt auf seinem Quantencomputer eine unmögliche, künstlich beschleunigte **Rotverschiebung**: Eine ganze ferne Galaxie (*Rogue Galaxy*) rast auf den kosmologischen Ereignishorizont zu – begleitet von mysteriösen psionischen Echos in der Milchstraße.
 * Indem er das alte, mit Lichtgeschwindigkeit reisende Licht wie ein historisches Video auswertet und mit gesperrten Archiven aus dem Jahr **2035** verknüpft, kommt er der vertuschten Wahrheit auf die Spur und befreit Najmafar auf Ceres-9.
 * Sein echtes Forschungsschiff ist die **Ar-Riḥla**.
 
@@ -91,23 +102,25 @@ Doch in einem bestimmten Sektor des Kosmos wurde dieses Naturgesetz gebrochen �
 * Sie merkt als Erste, dass mit Tariq etwas nicht stimmt, als er ihr gemeinsames wöchentliches Ritual schwänzt und enorme Rechenkapazität verbraucht. Sie empfindet mehr für Tariq als nur Freundschaft, respektiert aber seine religiösen Prinzipien.
 * **Begegnung / Rettung im Spiel:** Der Spieler findet Valeria während eines waghalsigen Cloud-Dive-Sprungs und muss sie rechtzeitig aus den tiefen Schichten eines Gasriesen retten/einsammeln, bevor sie zu weit ins Innere stürzt.
 
-### 🦗 Der vegetarische Schwarm-Ketzer (Begleiter #3 – Name noch offen)
-* Ein gefräßiges Alien aus der Zerg-/Tyraniden-artigen Schwarm-Spezies, das wie ein Großteil seiner neuen Bewegung kein Fleisch mehr frisst – aber im Konflikt mit der alten Ordnung seiner Heimat als **Ketzer** gilt.
-* **Gespräche & Tiefe:** Zwischen den Sprüngen taucht der Spieler über Dialoge tief in die Ideologie des Schwarms ein (Fleisch als „Kannibalismus an den Vorfahren“, Moral vs. Kahlfraß ganzer Planeten).
+### 🦗 Der vegane Schwarm-Ketzer (Begleiter #3 – Name noch offen)
+* Ein gefräßiges Alien aus der Zerg-/Tyraniden-artigen Schwarm-Spezies, dessen Spezies durch die Psi-Wellen telepathisch wurde und auf reine Pflanzennahrung umgestiegen ist.
+* **Fundort:** Auf einer **Forschungsstation**, auf der Experimente (u. a. rund um Herbizid-Abwehr / Unfruchtbarkeit) an ihm durchgeführt werden.
+* **Gespräche & Tiefe:** Zwischen den Sprüngen taucht der Spieler über Dialoge tief in die Ideologie des Schwarms ein (Telepathie, „Kannibalismus“-Tabu, Bürgerkrieg, Kahlfraß ganzer Planeten).
 * **Gameplay-Rolle (Entwurf):** Physisch extrem robust für gefährliche Außenmissionen, verweigert aber das Verletzen/Verzehren von Fleischwesen und benötigt pflanzliche Biomasse.
 
 ### 🔑 Der Anleiter (Begleiter #4 – Letzter der Vorläufer)
-* Das einzige zurückgebliebene Wesen einer längst vergessenen High-Tech-Spezies, ursprünglich abgestellt, um jüngeren Zivilisationen den Umgang mit der hinterlassenen Technologie zu erklären.
-* **Der Haken:** Nach Äonen der Einsamkeit hat er schlicht das **Superpasswort / den Admin-Zugang vergessen** und kämpft nun frustriert mit seinen eigenen Relikten.
-* **Parallele zu Najmafar:** Wie Najmafar ein zurückgelassener Bote einer verschwundenen Welt – Quelle sowohl trockenen Humors als auch unerwarteter Empathie.
+* Einer der zurückgelassenen Erklärer der vergessenen Vorläufer-Zivilisation, der nach Äonen einfach das **Superpasswort vergessen** hat.
+* **Fundort:** Arbeitet frustriert bei einer **Schrott-Recycling-Organisation** am Rand des riesigen Müllclusters **Big Trash** (wo INSAN auch die Mega-Wissensdatenbank der Vorläufer entsorgt hat).
+* **Parallele zu Najmafar:** Wie Najmafar ein zurückgelassener Bote einer verschwundenen Welt – und über die Relikte auf *Big Trash* besitzt er Hinweise auf die Mu'ammirun und Najmafars Bruder.
 
-### 🕯️ Der Ereignishorizont-Mönch (Begleiter #5 – Name noch offen)
-* Mitglied des Schwarzes-Loch-Mönchsordens, das ein **winziges künstliches Schwarzes Loch** am Körper trägt, welches ihn im Nanometer-Tempo langsam in sich hineinzieht.
-* **Dynamik an Bord:** Bildet den schärfsten philosophischen Kontrast zu Najmafar (Ereignishorizont als Erlösung vs. ewige Verbannung) und zu Tariq Jamal.
+### 🕯️ Der Ereignishorizont-Mönch (Begleiter #5 – *Children of Event Horizon*, Name noch offen)
+* Mitglied der *Children of Event Horizon*, der ein **winziges künstliches Schwarzes Loch** am Körper trägt, das ihn im Nanometer-Tempo langsam in sich hineinzieht.
+* **Fundort:** Gestrandet in der Nähe eines **extrem hellen Sterns**, dessen Strahlung ihn langsam tötet, nachdem ihn die Psi-Wellen vom Kurs abgebracht haben.
+* **Dynamik & Twist:** Gehört unwissentlich genau zur Ideologie/Spezies der Gegenspieler, die Najmafars *Rogue Galaxy* verbannen – der schärfste philosophische Kontrast an Bord.
 
 ### 📡 Markus (Zeitebene 2035)
 * Astrophysiker auf der Erde im Jahr **2035** (noch vor der interstellaren Raumfahrt der Menschheit).
-* Er entdeckt mit seinem Team sowohl die ersten Messwerte der „Verlangsamung“ als auch den außerirdischen Programmcode (**Al-Jann**) im kosmischen Rauschen.
+* Er entdeckt mit seinem Team sowohl die ersten Messwerte der unnatürlich abdriftenden **Rogue Galaxy** als auch den außerirdischen Programmcode (**Al-Jann**) im kosmischen Rauschen.
 * Als Hacker in seine Datenbanken einbrechen und Teile des Codes leaken, gerät Markus zwischen alle Fronten: Verschwörungstheoretiker, Whistleblower und Regierungsbehörden, die seine Entdeckung beschlagnahmen, ihn öffentlich als Wahnsinnigen abstempeln und den Code heimlich für ihren eigenen technologischen Aufstieg ausschlachten.
 
 ---
@@ -116,13 +129,13 @@ Doch in einem bestimmten Sektor des Kosmos wurde dieses Naturgesetz gebrochen �
 
 | Epoche / Jahr | Ereignis | Hintergrund / Bedeutung |
 | :--- | :--- | :--- |
-| **Vor Äonen** | Verbannung der Mu'ammirun | Gegenspieler verstärken die Dunkle Energie um die Heimatgalaxie der Mu'ammirun. Vor dem Verschwinden hinter dem Horizont werden Boten in Nachbargalaxien entsandt. |
+| **Vor Äonen** | Verbannung der Mu'ammirun | Gegenspieler (*Children of Event Horizon* / Verbündete) verstärken die Dunkle Energie um die Heimatgalaxie der Mu'ammirun. Vor dem Verschwinden hinter dem Horizont werden Boten in Nachbargalaxien entsandt. |
 | **1859 (Erde)** | Zusammenbruch der Telegraphennetze (*Carrington-Event*) | Najmafars erster Versuch vom Spiralarm aus, das Übersetzungs-Saatgut zur Erde zu senden. Das menschliche Netz ist zu primitiv; die Leitungen brennen durch. Offizielle Erklärung: Sonnenwind. |
 | **1971 (Hawaii)** | Absturz des *ALOHAnet* | Zweiter Sendeversuch Najmafars auf das frühe Funk-Computernetzwerk auf Hawaii. Das System stürzt ab, doch ein winziges Code-Fragment überlebt unbemerkt. |
-| **2035 (Erde)** | **Markus & Das Jann-Protokoll** | Najmafars verzweifelte Datenströme überlasten kurzzeitig das Internet. Markus entdeckt die Daten der „Verlangsamung“ und den adaptiven Code (*Al-Jann*). Ein Hacker-Angriff führt zum Leak; Regierungen vertuschen den Vorfall, sperren die Daten mit dem Tag „Unwichtig“ weg und nutzen *Al-Jann* heimlich für sich. |
-| **Nach 2035** | Der falsche Raumfahrt-Boom | Dank des geplünderten *Jann*-Codes kolonisiert die Menschheit rasch den Mars, entwickelt Quantenantriebe, neue Genetik und Medizin. Offizielle Geschichte später: Man habe ein *totes* Alien-Artefakt gefunden. Der aktive Hilferuf Najmafars wird komplett totgeschwiegen. |
+| **2035 (Erde)** | **Markus & Das Jann-Protokoll** | Najmafars verzweifelte Datenströme überlasten kurzzeitig das Internet. Markus entdeckt die Anomalie der abdriftenden *Rogue Galaxy* und den adaptiven Code (*Al-Jann*). Ein Hacker-Angriff führt zum Leak; Regierungen vertuschen den Vorfall, sperren die Daten mit dem Tag „Unwichtig“ weg und nutzen *Al-Jann* heimlich für sich. |
+| **Nach 2035** | Der falsche Raumfahrt-Boom | Dank des geplünderten *Jann*-Codes kolonisiert die Menschheit rasch den Mars, entwickelt Quantenantriebe und verlässt die Erde – hinterlässt aber einen verdunkelten Schrott-Orbit (*Kessler-Syndrom*). Der aktive Hilferuf Najmafars wird komplett totgeschwiegen. |
 | **Vor Spielbeginn** | Najmafars Gefangennahme | Ausgezehrt von den Übertragungen und der Einsamkeit wird Najmafar am Perseus-Rand eingefangen und im Zoo von **Ceres-9** zur Schau gestellt. |
-| **Gegenwart (Spiel)** | **Dr. Tariq Jamal & Der Ausbruch** | Die Schockwelle und Gammablitze der außer Kontrolle geratenen Bremsung bei Sagittarius A* erreichen die Milchstraße. Tariq entschlüsselt über altes Licht und die 2035-Archive die Koordinaten, reist nach Ceres-9 und befreit Najmafar. |
+| **Gegenwart (Spiel)** | **Dr. Tariq Jamal & Der Ausbruch** | Tariq entdeckt über Licht-Archäologie und die 2035-Archive die Wahrheit über die *Rogue Galaxy* und Najmafars Hilferuf, reist nach Ceres-9 und befreit ihn. |
 
 ---
 
@@ -132,8 +145,10 @@ Doch in einem bestimmten Sektor des Kosmos wurde dieses Naturgesetz gebrochen �
   Von Najmafar gesendeter, extrem hochentwickelter, selbstlernender Datenstrom. Er gleicht keinem menschlichen Quellcode, sondern analysiert die Denk- und Kommunikationsweise einer Zivilisation, um ihr technologisch auf die Sprünge zu helfen, damit eine Verständigung möglich wird. Die Übersetzungssoftware wählte für ihren Absender die semitische Wurzel **G-N-N (ج-ن-ن / *Ğann* – „das Verborgene / Unsichtbare“)**, was von menschlichen Informatikern zunächst als *Generative Neural Network (GNN)* fehlinterpretiert wurde.
 * **Licht-Archäologie (Blick in die Vergangenheit):**
   Tariq Jamals wissenschaftliche Methode, das vor Jahrhunderten oder Jahrtausenden abgestrahlte Licht im Weltraum mithilfe seines neutralen Quantencomputers wie eine Videoaufnahme der Vergangenheit auszulesen und mit historischen Erddaten (2035) zu korrelieren.
-* **Sagittarius A* (Das überladene Herz):**
-  Das supermassereiche Schwarze Loch im Zentrum der Milchstraße (~26.000 Lichtjahre entfernt). Dort manipuliert ein verzweifeltes Geschwisterwesen von Najmafar die Gravitation so stark, dass tödliche Gammablitze und Schockwellen entstehen.
+* **Rogue Galaxy & Kosmologischer Ereignishorizont:**
+  Najmafars abdriftende Heimatgalaxie, die durch künstlich verstärkte Dunkle Energie schneller als natürlich auf die Grenze zudriftet, hinter der sich der Raum schneller als das Licht ausdehnt ($v > c$) – ewige Dunkelheit und Isolation.
+* **Psionische Wellen (Das Echo der Boten):**
+  Die verzweifelten Langstrecken-Impulse von Najmafar und seinen Geschwistern. Sie wirken auf jede Spezies der Milchstraße unterschiedlich (u. a. Ursprung des *Jann*-Codes, der Telepathie des veganen Schwarms und der Kursabweichung des Ereignishorizont-Mönchs).
 
 ---
 
@@ -153,9 +168,9 @@ Doch in einem bestimmten Sektor des Kosmos wurde dieses Naturgesetz gebrochen �
 * **Bisheriger Prolog & Kern-Cast-Reihenfolge (Version 1):**
   1. **Ceres-9 Ausbruch & Orbit von Perseus-Rand:** Dr. Tariq Jamal befreit Najmafar; Bergung der echten **Ar-Riḥla** aus der INSAN-Verwahrstelle Zeta-9 (inkl. Nebenquest **Voyager 2**). → **Begleiter #1: Tariq Jamal**.
   2. **Gasriesen-Rettung:** Aufspüren und rechtzeitiges Bergen von **Valeria** beim *Gas-Giant Cloud-Diving*, bevor sie zu tief in den Gasriesen stürzt. → **Begleiter #2: Valeria**.
-  3. **Kahlgefressene Klasse-M-Welten:** Spuren des vegetarischen Schwarms entdecken → **Begleiter #3: Der vegetarische Schwarm-Ketzer**.
-  4. **Vorläufer-Ruinen:** Begegnung mit dem zurückgelassenen High-Tech-Erklärer ohne Passwort → **Begleiter #4: Der Anleiter**.
-  5. **Singularitäts-Pilger:** Begegnung mit dem Schwarzes-Loch-Orden → **Begleiter #5: Der Ereignishorizont-Mönch**.
+  3. **Forschungsstation & kahlgefressene Klasse-M-Welten:** Spuren des veganen Schwarms entdecken & Befreiung aus dem Experimentierlabor → **Begleiter #3: Der vegane Schwarm-Ketzer**.
+  4. **Big Trash (Schrott-Recycling):** Begegnung mit dem Vorläufer-Erklärer ohne Passwort inmitten des INSAN-Müllclusters → **Begleiter #4: Der Anleiter**.
+  5. **Die Licht-Falle am hellen Stern:** Rettung des geschwächten Pilgers der *Children of Event Horizon* → **Begleiter #5: Der Ereignishorizont-Mönch**.
 
 ---
 
