@@ -24,8 +24,8 @@ Im Universum gilt der **Zweite Hauptsatz der Thermodynamik**: Alles strebt der E
 
 Doch für eine bestimmte Galaxie geschieht dieses Schicksal **viel schneller als gedacht** – ausgelöst durch eine gezielte kosmische Verbannung:
 
-### A. Die Rogue Galaxy (Künstliche Rotverschiebung)
-* Eine ferne Galaxie – die Heimat der **Mu'ammirun** – driftet nicht auf natürliche Weise ab, sondern wird durch künstlich verstärkte Dunkle Energie mit rasender Geschwindigkeit auf den kosmologischen Ereignishorizont zugestoßen.
+### A. Die Rogue Galaxy: Triangulum (M33)
+* Eine ferne Spiralgalaxie – die **Triangulum-Galaxie (M33)** (~2,7–3 Millionen Lichtjahre entfernt, ~40 Milliarden Sterne), Heimat der **Mu'ammirun** – driftet nicht auf natürliche Weise ab, sondern wird durch künstlich verstärkte Dunkle Energie mit rasender Geschwindigkeit aus der **Lokalen Gruppe** heraus auf den kosmologischen Ereignishorizont zugestoßen.
 * Wie ein Planet, der aus seinem Sonnensystem geschleudert wird, droht diese **Rogue Galaxy** für immer in der Dunkelheit zu verschwinden: Sobald sie den Horizont überschreitet, dehnt sich der Raum dazwischen schneller aus als das Licht ($v > c$). Kein Licht, keine Wärme, kein Gedanke und kein Reisender kann die Grenze je wieder überqueren – ewige kosmische Einzelhaft.
 
 ### B. Die ausgesandten Boten & das psionische Echo
@@ -38,8 +38,8 @@ Doch für eine bestimmte Galaxie geschieht dieses Schicksal **viel schneller als
 ## 2. Völker, Fraktionen & Entitäten
 
 ### 🌟 Die Mu'ammirun (المعمّرون – „Die Langlebigen / Die Erbauer“)
-* **Natur:** Eine uralte Zivilisation aus einer fernen, abdriftenden Galaxie. Sie sind kaum mit Menschen vergleichbar: Im Kern bestehen sie aus reiner Energie und psionischer Resonanz, können aber feste/organische Formen annehmen, durch das Vakuum reisen und altern völlig anders als biologische Wesen.
-* **Abhängigkeit:** Trotz ihrer enormen psionischen Willenskraft und überlegenen Technologie sind sie an die physikalischen Grenzen der Schöpfung gebunden: Sie brauchen Licht, Wärme, Gravitation und Resonanz. Absolute Isolation hinter dem Ereignishorizont ist für sie das schlimmste denkbare Schicksal.
+* **Natur & Größe (Typ-III-Zivilisation):** Eine uralte Zivilisation, die fast die gesamte **Triangulum-Galaxie (M33)** (~40 Milliarden Sterne) umspannte und bereits erste Pionier-Boten und Resonanz-Knoten in die Nachbargalaxien der Lokalen Gruppe (Andromeda, Milchstraße) ausgesandt hatte. Sie sind kaum mit Menschen vergleichbar: Im Kern bestehen sie aus reiner Energie und psionischer Resonanz, können aber feste/organische Formen annehmen, durch das Vakuum reisen und altern völlig anders als biologische Wesen.
+* **Abhängigkeit:** Trotz ihrer enormen psionischen Willenskraft und galaxienweiten Technologie sind sie an die physikalischen Grenzen der Schöpfung gebunden: Sie brauchen Licht, Wärme, Gravitation und Resonanz. Absolute Isolation hinter dem Ereignishorizont ist für sie das schlimmste denkbare Schicksal – und genau deshalb griffen ihre Feinde zur Raumzeit selbst als Waffe, da ein offener Krieg gegen ein 40-Milliarden-Sterne-Reich unmöglich war.
 
 ### 🌑 Die Gegenspieler der Mu'ammirun (Kosmische Verbannung)
 *(Drei komplementäre Aspekte, die im Verlauf der Story ausgearbeitet werden können)*
@@ -55,20 +55,21 @@ Doch für eine bestimmte Galaxie geschieht dieses Schicksal **viel schneller als
 * **Ursprung des Wahnsinns:** Da die menschliche Raumfahrt- und KI-Infrastruktur auf gestohlenen, unverstandenen Fragmenten des außerirdischen **Jann-Protokolls** (von 2035) aufbaut, spukt in den tiefsten Subroutinen der INSAN-KIs noch immer Najmafars verzweifelter Ur-Befehl: *„Halte alles fest! Verhindere das Abdriften!“*
 * In der bürokratischen Logik einer Parkraum- und Bergungs-KI hat sich dieser tragische Hilferuf in den absurden Zwang verwandelt, im gesamten Sektor jedes Schiff, jeden Satelliten und sogar historische Sonden wie **Voyager 2** mit Parkkrallen „festzuhalten“ und in Verwahrstellen (wie *Zeta-9*) abzuschleppen.
 
-### 🌿 Der vegane Schwarm (Pflanzenfressende Ex-Raubtiere)
+### 🌿 Die Vora'kith (Der vegane Schwarm – Pflanzenfressende Ex-Raubtiere)
 * **Natur:** Eine ursprünglich extrem gefräßige, biologische Schwarm-Spezies (optisch/biologisch angelehnt an Zerg/Tyraniden).
-* **Der ideologische Umbruch (Ausgelöst durch die Psi-Wellen):** Der Sinneswandel entstand nicht zufällig, sondern durch die anhaltenden **psionischen Wellen von Najmafars Geschwistern**. Jede Spezies reagiert anders auf diese Resonanz – beim Schwarm weckte sie plötzlich **Telepathie**. Zum ersten Mal spürten die Raubtiere, dass ihre Beute fühlende, empfindende Wesen sind. Vielen verging schlagartig der Appetit; daraus wuchs die Überzeugung, dass alle Fleisch-und-Blut-Wesen gemeinsame Ur-Vorfahren teilen und Fleisch zu essen daher **Kannibalismus** sei. Als ein Einzelner begann, Pflanzen und Biomasse zu fressen, brach zunächst ein Bürgerkrieg mit den alten Fleischfressern aus – bis fast der gesamte Schwarm erkannte, dass Pflanzen überraschend gut schmecken.
-* **Die unfreiwillige Öko-Katastrophe:** Was moralisch als Segen begann, wurde ökologisch zum Fluch. Der Schwarm verschont zwar jedes tierische und intelligente Lebewesen, frisst dafür aber mit unstillbarem Appetit ganze **Klasse-M-Planeten kahl**. Im Spiel stößt man auf Welten, auf denen dichte Wälder und Dschungel nahezu verschwunden sind, während die Fauna völlig unberührt bleibt – und der Schwarm sucht nun verzweifelt nach neuen grünen Welten.
-* **Reaktionen der Galaxie (Zwei Fraktionen):**
-  * *Botanische Lösung:* Forscher und Biologen errichteten riesige, genmanipulierte **Garten- und Botanik-Stationen**, um den gigantischen Pflanzenhunger des Schwarms friedlich zu steuern.
-  * *Radikale Abwehr:* Eine andere Fraktion setzte aggressive **Pflanzenschutz- und Vernichtungsmittel** ein, um den Schwarm fernzuhalten. Für die Flora wirkte es – für die Schwarm-Wesen jedoch war es eine Katastrophe: Die Chemikalien machten sie **unfruchtbar** und bedrohen nun ihr Fortbestehen.
-* **Fundort im Spiel:** Ein gefangenes Exemplar dieser Spezies wird vom Spieler auf einer **Forschungsstation** gefunden, auf der Experimente an ihm durchgeführt werden.
+* **Der ideologische Umbruch (Ausgelöst durch die Psi-Wellen):** Der Sinneswandel entstand nicht zufällig, sondern durch die anhaltenden **psionischen Wellen von Najmafars Geschwistern**. Jede Spezies reagiert anders auf diese Resonanz – bei den **Vora'kith** weckte sie plötzlich **Telepathie**. Zum ersten Mal spürten die Raubtiere, dass ihre Beute fühlende, empfindende Wesen sind. Vielen verging schlagartig der Appetit; daraus wuchs die Überzeugung, dass alle Fleisch-und-Blut-Wesen gemeinsame Ur-Vorfahren teilen und Fleisch zu essen daher **Kannibalismus** sei. Als ein Einzelner begann, Pflanzen und Biomasse zu fressen, brach zunächst ein Bürgerkrieg mit den alten Fleischfressern aus – bis fast der gesamte Schwarm erkannte, dass Pflanzen überraschend gut schmecken.
+* **Die unfreiwillige Öko-Katastrophe:** Was moralisch als Segen begann, wurde ökologisch zum Fluch. Die Vora'kith verschonen zwar jedes tierische und intelligente Lebewesen, fressen dafür aber mit unstillbarem Appetit ganze **Klasse-M-Planeten kahl**. Im Spiel stößt man auf Welten, auf denen dichte Wälder und Dschungel nahezu verschwunden sind, während die Fauna völlig unberührt bleibt – und die Vora'kith suchen nun verzweifelt nach neuen grünen Welten.
+* **Reaktionen des Jann-Imperiums (Botanik, Herbizide & Qahwun):**
+  * *Botanische Lösung:* Forscher und Biologen errichteten riesige, genmanipulierte **Garten- und Botanik-Stationen**, um den gigantischen Pflanzenhunger der Vora'kith friedlich zu steuern.
+  * *Herbizid-Katastrophe:* Als die Menschheit sah, dass die Vora'kith Klasse-M-Planeten nahezu unbewohnbar machten, pumpten Herbizid-Hersteller ganze Welten mit aggressiven Pflanzenschutzmitteln voll. Das hielt die Vora'kith zwar fern – machte sie aber **unfruchtbar**, sodass ihre Population dramatisch einbrach.
+  * *Der Luxus-Kaffee **Qahwun**:* Gleichzeitig entdeckte man einen skurrilen, lukrativen Nebeneffekt: Wenn Vora'kith kontrolliert Kaffeepflanzen bzw. Kaffeebohnen fressen, entsteht daraus **Qahwun** – ein extrem seltener, begehrter Luxus-Kaffee der Galaxie.
+* **Fundort im Spiel:** Ein gefangener Vora'kith wird vom Spieler auf einer **Forschungsstation** gefunden, auf der Herbizid- und Qahwun-Experimente an ihm durchgeführt werden.
 
 ### 🕳️ Children of Event Horizon (Der Mönchsorden des Ereignishorizonts)
 * **Glaube & Natur:** Eine asketische, kosmische Untergangssekte, die Schwarze Löcher anbetet und den **Ereignishorizont** nicht als Schrecken, sondern als höchste spirituelle Erlösung betrachtet. Ihr ultimatives Ziel ist es, sich in ein Schwarzes Loch zu stürzen. Biologisch/energetisch nähren sie sich von der Energie des Ereignishorizonts – buchstäblich vom **Zerreißen des Lichts**, wenn es von einem Schwarzen Loch angezogen wird.
 * **Das Ritual-Relikt:** Jeder Mönch trägt ein **winziges künstliches Schwarzes Loch** bei sich. Es ist klein genug, um seine Umgebung nicht sofort zu zerstören, zieht aber seinen Träger unaufhaltsam im **Nanometer-Tempo** Stück für Stück in sich hinein.
-* **Der große Plot-Twist:** Dieser Orden gehört zu genau jenem Volk (bzw. derselben Ideologie), das Najmafars Heimatgalaxie (*Rogue Galaxy*) hinter den Ereignishorizont verbannt – **aber Najmafar weiß das anfangs nicht!** Für Najmafar bedeutet der Ereignishorizont ewige Verbannung, für den Mönch das Paradies.
-* **Fundort im Spiel:** Durch die psionischen Wellen ist ein Mönch vom Kurs abgekommen und viel zu nah an einem **extrem hellen Stern** gestrandet. Die intensive Strahlung schwächt und tötet ihn langsam, sodass ihm die Energie fehlt, um zu einem Ereignishorizont zurückzukehren – hier kommt der Spieler ins Spiel.
+* **Der große Plot-Twist:** Dieser Orden gehört zu genau jenem Volk (bzw. derselben Ideologie), das Najmafars Heimatgalaxie (*Rogue Galaxy* M33) hinter den Ereignishorizont verbannt – **aber Najmafar weiß das anfangs nicht!** Für Najmafar bedeutet der Ereignishorizont ewige Verbannung, für den Mönch das Paradies.
+* **Pilgerort & Fundort in Sektor 1:** In Sektor 1 gibt es nur **ein einziges, seltenes stellares Schwarzes Loch** mitten in einem dunklen Sternenfriedhof aus Braunen und Weißen Zwergen – ihr heiliger Pilgerort. Auf dem Weg dorthin wurde ein Mönch durch die psionischen Wellen vom Kurs abgebracht und strandete viel zu nah an einem **extrem hellen Stern**, dessen Strahlung ihn langsam tötet – hier kommt der Spieler ins Spiel.
 
 ### 🏛️ Die vergessenen Vorläufer & „Big Trash“ (Anti-Protheaner)
 * **Prämisse:** Eine längst untergegangene High-Tech-Zivilisation, die überall in der Galaxie uralte Relikte und Megatechnologie hinterlassen hat. Ihre noch aktiven Überbleibsel verursachen in vielen Sektoren **lokale Schwerkraft-Anomalien**, mit denen der Spieler erstmals direkt interagieren kann.
@@ -76,9 +77,9 @@ Doch für eine bestimmte Galaxie geschieht dieses Schicksal **viel schneller als
 * **Big Trash (Der interstellare Müllhaufen):** Die zentrale Mega-Wissensstruktur der Vorläufer (in der sich auch Aufzeichnungen über die **Mu'ammirun**, Najmafar und seinen Bruder befinden) wurde von den durchgeknallten **INSAN-Drohnen** fälschlicherweise als „Weltraummüll“ klassifiziert und auf einen mehrere Lichtjahre großen Müllcluster namens **Big Trash** geschleppt. Von weitem wirkt *Big Trash* wie eine gigantische Raumstruktur – tatsächlich steckt dort unermessliche High-Tech im Schrott, die sich nur niemand die Mühe macht herauszuholen.
 * **Fundort im Spiel:** Der Spieler begegnet einem Vorläufer-Anleiter, der frustriert bei einer **Schrott-Recycling-Organisation** am Rand von *Big Trash* arbeitet.
 
-### 🌍 Das Schicksal der Erde
-* Dank der Daten, die Najmafar über seine psionischen Wellen (1859, 1971, 2035) an die Menschheit sandte, entwickelten die Menschen rasch fortschrittliche Antriebe, verließen die Erde und gründeten zahlreiche Kolonien.
-* **Der vergessene Preis:** Durch den überhasteten Raumfahrt-Boom wurde der Erdorbit derart extrem mit alten Satelliten, Trümmern und Weltraumschrott zugemüllt (*Kessler-Syndrom* im Extrem), dass ein Flug zur Erde oder von ihr weg heute fast einem **Himmelfahrtskommando** gleicht. Der Schrottgürtel hat buchstäblich den Himmel verdunkelt.
+### 🌍 Das Jann-Imperium & Das Schicksal der Erde
+* **Das Jann-Imperium (15–20 Kolonien):** Dank der Daten, die Najmafar über seine psionischen Wellen (1859, 1971, 2035) an die Menschheit sandte, entwickelten die Menschen rasch fortschrittliche Antriebe, verließen die Erde und gründeten rund **15 bis 20 Kolonien** in der lokalen Nachbarschaft der Sonne – ironischerweise benannt nach dem gestohlenen *Jann*-Protokoll, ohne den eigentlichen Absender anzuerkennen.
+* **Der vergessene Preis (Erde):** Durch den überhasteten Raumfahrt-Boom wurde der Erdorbit derart extrem mit alten Satelliten, Trümmern und Weltraumschrott zugemüllt (*Kessler-Syndrom* im Extrem), dass ein Flug zur Erde oder von ihr weg heute fast einem **Himmelfahrtskommando** gleicht. Der Schrottgürtel hat buchstäblich den Himmel verdunkelt.
 * **Die ironische Pointe:** Einen einzigen positiven Nebeneffekt hatte die verdunkelte Atmosphäre immerhin – **die Erderwärmung wurde dadurch aufgehalten.**
 
 ---
@@ -176,11 +177,11 @@ Doch für eine bestimmte Galaxie geschieht dieses Schicksal **viel schneller als
 
 ## 8. Offene Design-Fragen & Nächste Story-Schritte
 
-- [ ] **Name der Heimatgalaxie der Mu'ammirun (*Rogue Galaxy*):** Wie soll die abdriftende Galaxie heißen (in der Sprache der Mu'ammirun vs. astronomische Katalogbezeichnung)?
-- [ ] **Endziel der Hauptstory (bewusst noch offen):** Bleibt *Sagittarius A** das finale Ziel oder entwickelt sich die Handlung stärker rund um die *Rogue Galaxy* und die Begegnungen im Sektor?
+- [x] **Heimatgalaxie der Mu'ammirun (*Rogue Galaxy*):** **Triangulum-Galaxie (M33)** (~40 Mrd. Sterne, Typ-III-Reich der Mu'ammirun, aus der Lokalen Gruppe weggestoßen). *(Optional: poetischer Eigenname in der Sprache der Mu'ammirun.)*
+- [x] **Spielbarer Sektor / Kartengröße:** Sektor-Cluster-Prinzip — **Sektor 1: Lokaler Orion-/Perseus-Sektor (~180 Sternensysteme)** mit **Jann-Imperium (15–20 Kolonien)**, **INSAN-Zone**, **Big Trash**, **Vora'kith-Weidegründen** und dem **Sternenfriedhof mit 1 Pilger-Schwarzem-Loch**. Spätere Spielkapitel können weitere ~150-Sterne-Sektoren freischalten.
 - [ ] **Namen & Feinzeichnung der Begleiter #3–#5:** Eigennamen, genaue Fundorte/Trigger und die jeweiligen Außenmissions-Stärken & -Risiken für Schwarm-Ketzer, Anleiter und Ereignishorizont-Mönch.
 - [ ] **Mechanik „Entführung & Verwaltung“ (Version 1):** Konkrete Ausarbeitung von *Psi-Kontrolle vs. Verbindung*, Bedürfnissen/Psyche, Gesprächen zwischen den Sprüngen und Valerias Gasriesen-Rettung.
-- [ ] **Ausgestaltung der Gegenspieler:** Wann und wie treten die Gegenspieler (die die Dunkle Energie manipuliert haben) im Spiel direkt in Erscheinung?
+- [ ] **Endziel der Hauptstory (bewusst noch offen):** Wie entwickelt sich der große Handlungsbogen rund um M33, die *Children of Event Horizon* und Najmafars Bruder?
 
 ---
 

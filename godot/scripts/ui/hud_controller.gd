@@ -814,12 +814,20 @@ func _setup_galaxy_map_ui() -> void:
 	if not galaxy_map_panel:
 		return
 
+	# Fullscreen Star Map Overlay covering the entire viewport
+	galaxy_map_panel.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	galaxy_map_panel.offset_left = 0.0
+	galaxy_map_panel.offset_top = 0.0
+	galaxy_map_panel.offset_right = 0.0
+	galaxy_map_panel.offset_bottom = 0.0
+	galaxy_map_panel.z_index = 40
+
 	var modal_style := StyleBoxFlat.new()
-	modal_style.bg_color = Color(0.025, 0.05, 0.11, 0.96)
-	modal_style.border_color = Color(0.38, 0.62, 0.96, 0.65)
-	modal_style.set_border_width_all(2)
-	modal_style.set_corner_radius_all(10)
-	modal_style.set_content_margin_all(14)
+	modal_style.bg_color = Color(0.014, 0.028, 0.064, 0.99)
+	modal_style.border_color = Color(0.28, 0.56, 0.90, 0.45)
+	modal_style.set_border_width_all(0)
+	modal_style.set_corner_radius_all(0)
+	modal_style.set_content_margin_all(12)
 	galaxy_map_panel.add_theme_stylebox_override("panel", modal_style)
 
 	var root_vbox: VBoxContainer = galaxy_map_panel.get_node_or_null("VBox") as VBoxContainer
@@ -829,7 +837,9 @@ func _setup_galaxy_map_ui() -> void:
 		galaxy_map_panel.add_child(root_vbox)
 	for child in root_vbox.get_children():
 		child.queue_free()
-	root_vbox.add_theme_constant_override("separation", 10)
+	root_vbox.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	root_vbox.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	root_vbox.add_theme_constant_override("separation", 8)
 
 	# 1. Header Bar with Quick Navigation Buttons
 	var header_row := HBoxContainer.new()
@@ -839,18 +849,18 @@ func _setup_galaxy_map_ui() -> void:
 	var title_lbl := Label.new()
 	title_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	title_lbl.add_theme_color_override("font_color", Color(0.68, 0.48, 1.0))
-	title_lbl.text = "🌌 GALAKTISCHE STERNENKARTE (1.000 Sternensysteme)"
+	title_lbl.text = "🌌 SEKTOR 1: LOKALER ORION-/PERSEUS-SEKTOR (180 Systeme)"
 	header_row.add_child(title_lbl)
 
 	var btn_focus_cur := Button.new()
-	btn_focus_cur.text = "📍 Zu Najmafar"
+	btn_focus_cur.text = "📍 Najmafar"
 	btn_focus_cur.pressed.connect(func():
-		_select_map_system(GameState.current_system_id, true, 2.2)
+		_select_map_system(GameState.current_system_id, true, 1.9)
 	)
 	header_row.add_child(btn_focus_cur)
 
 	var btn_full_gal := Button.new()
-	btn_full_gal.text = "🌀 Ganze Galaxie"
+	btn_full_gal.text = "🌀 Ganzer Sektor"
 	btn_full_gal.pressed.connect(func():
 		if map_canvas:
 			map_canvas.call("reset_full_galaxy_view")
@@ -858,46 +868,63 @@ func _setup_galaxy_map_ui() -> void:
 	header_row.add_child(btn_full_gal)
 
 	var btn_depot := Button.new()
-	btn_depot.text = "🔶 INSAN-Depot #77"
+	btn_depot.text = "🔶 INSAN #77"
 	btn_depot.pressed.connect(func():
 		var dep_sys: Dictionary = GameState.get_insan_depot_system()
 		var dep_id: int = int(dep_sys.get("id", 77))
-		_select_map_system(dep_id, true, 2.2)
+		_select_map_system(dep_id, true, 1.9)
 	)
 	header_row.add_child(btn_depot)
 
+	var btn_trash := Button.new()
+	btn_trash.text = "♻️ Big Trash"
+	btn_trash.pressed.connect(func():
+		_select_map_system(120, true, 1.8)
+	)
+	header_row.add_child(btn_trash)
+
 	var btn_core := Button.new()
-	btn_core.text = "🕳️ Sagittarius A*"
+	btn_core.text = "🕳️ Stiller Horizont"
 	btn_core.pressed.connect(func():
-		_select_map_system(0, true, 2.4)
+		_select_map_system(0, true, 1.9)
 	)
 	header_row.add_child(btn_core)
+
+	var btn_toggle_list := Button.new()
+	btn_toggle_list.text = "📋 Liste ausblenden"
+	header_row.add_child(btn_toggle_list)
 
 	var btn_close := Button.new()
 	btn_close.text = "✕ [M / Esc]"
 	btn_close.pressed.connect(_close_galaxy_map)
 	header_row.add_child(btn_close)
 
-	# 2. Split Content: Left = Interactive 2D Galaxy Map Canvas, Right = Search + 1,000-System List + Telemetry
+	# 2. Split Content: Left = Fullscreen Interactive 3D Cylinder Star Map, Right = Collapsible System List & Warp Telemetry
 	var split_row := HBoxContainer.new()
+	split_row.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	split_row.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	split_row.add_theme_constant_override("separation", 12)
+	split_row.add_theme_constant_override("separation", 10)
 	root_vbox.add_child(split_row)
 
 	map_canvas = GalaxyMapCanvasScript.new() as Control
 	map_canvas.name = "GalaxyMapCanvas"
 	map_canvas.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	map_canvas.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	map_canvas.custom_minimum_size = Vector2(640.0, 560.0)
+	map_canvas.custom_minimum_size = Vector2(520.0, 420.0)
 	map_canvas.connect("system_selected", _on_canvas_system_selected)
 	map_canvas.connect("system_activated", _on_canvas_system_activated)
 	split_row.add_child(map_canvas)
 
 	var right_col := VBoxContainer.new()
-	right_col.custom_minimum_size = Vector2(480.0, 560.0)
+	right_col.custom_minimum_size = Vector2(380.0, 420.0)
 	right_col.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	right_col.add_theme_constant_override("separation", 8)
 	split_row.add_child(right_col)
+
+	btn_toggle_list.pressed.connect(func():
+		right_col.visible = not right_col.visible
+		btn_toggle_list.text = "📋 Liste ausblenden" if right_col.visible else "📋 Liste einblenden"
+	)
 
 	var filter_row := HBoxContainer.new()
 	filter_row.add_theme_constant_override("separation", 6)
@@ -905,7 +932,7 @@ func _setup_galaxy_map_ui() -> void:
 
 	map_search_input = LineEdit.new()
 	map_search_input.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	map_search_input.placeholder_text = "🔍 Name, #ID, Sektor, Planet (z.B. Sol, Arrakis)..."
+	map_search_input.placeholder_text = "🔍 Name, #ID, Sektor (z.B. Sol, Big Trash, Veridia)..."
 	map_search_input.clear_button_enabled = true
 	map_search_input.text_changed.connect(func(_new_txt: String):
 		_refresh_galaxy_map_list(true)
@@ -913,14 +940,15 @@ func _setup_galaxy_map_ui() -> void:
 	filter_row.add_child(map_search_input)
 
 	map_filter_select = OptionButton.new()
-	map_filter_select.add_item("Alle (1.000)", 0)
+	map_filter_select.add_item("Alle (Sektor 1)", 0)
 	map_filter_select.add_item("🟢 In Sprungreichweite", 1)
 	map_filter_select.add_item("🧭 Nach Distanz", 2)
-	map_filter_select.add_item("⭐ Story & Quest", 3)
-	map_filter_select.add_item("🕳️ Galaktischer Kern", 4)
-	map_filter_select.add_item("🪐 Mittlerer Gürtel", 5)
-	map_filter_select.add_item("🌌 Äußerer Rand", 6)
-	map_filter_select.add_item("✅ Besucht", 7)
+	map_filter_select.add_item("⭐ Story & Begleiter", 3)
+	map_filter_select.add_item("♻️ Big Trash", 4)
+	map_filter_select.add_item("🌍 Jann-Imperium", 5)
+	map_filter_select.add_item("🌿 Vora'kith-Sektor", 6)
+	map_filter_select.add_item("🕳️ Sternenfriedhof", 7)
+	map_filter_select.add_item("✅ Besucht", 8)
 	map_filter_select.item_selected.connect(func(_idx: int):
 		_refresh_galaxy_map_list(true)
 	)
@@ -928,7 +956,7 @@ func _setup_galaxy_map_ui() -> void:
 
 	map_count_label = Label.new()
 	map_count_label.add_theme_color_override("font_color", Color(0.62, 0.76, 0.92))
-	map_count_label.text = "1.000 Sternensysteme verfügbar"
+	map_count_label.text = "Sektor 1: Lokaler Orion-/Perseus-Sektor"
 	right_col.add_child(map_count_label)
 
 	map_item_list = ItemList.new()
@@ -957,7 +985,7 @@ func _setup_galaxy_map_ui() -> void:
 	map_detail_label.bbcode_enabled = true
 	map_detail_label.fit_content = true
 	map_detail_label.scroll_active = false
-	map_detail_label.custom_minimum_size = Vector2(440.0, 82.0)
+	map_detail_label.custom_minimum_size = Vector2(340.0, 82.0)
 	detail_vbox.add_child(map_detail_label)
 
 	map_warp_btn = Button.new()
@@ -983,6 +1011,7 @@ func _ensure_galaxy_cache() -> void:
 		var sec_id: String = str(sys.get("sectorId", "sector_outer_rim"))
 		var sec_name: String = str(sys.get("sectorName", "Unbekannter Sektor"))
 		var wx: float = float(sys.get("x", 0.0))
+		var wy: float = float(sys.get("y", 0.0))
 		var wz: float = float(sys.get("z", 0.0))
 		var star_dict: Dictionary = sys.get("star", {}) if typeof(sys.get("star")) == TYPE_DICTIONARY else {}
 		var star_type: String = str(star_dict.get("type", "Main Sequence"))
@@ -999,23 +1028,30 @@ func _ensure_galaxy_cache() -> void:
 					hab_count += 1
 
 		var is_depot: bool = bool(sys.get("isInsanDepot", false)) or sname.contains("INSAN")
-		var is_core_anchor: bool = bool(sys.get("isCoreAnchor", false)) or sid == 0
-		var is_lore: bool = (sid in [0, 1, 2, 3, 4]) or is_depot
+		var is_core_anchor: bool = bool(sys.get("isCoreAnchor", false)) or bool(sys.get("isBlackHole", false)) or sid == 0
+		var story_anchor: String = str(sys.get("storyAnchor", ""))
+		var trash_density: float = float(sys.get("trashDensity", 0.0))
+		var vorakith_stripped: bool = bool(sys.get("vorakithStripped", false))
+		var is_lore: bool = (story_anchor != "") or is_depot or is_core_anchor
 
 		var short_lbl: String = sname
 		if sid == 0:
-			short_lbl = "🕳️ Sagittarius A*"
+			short_lbl = "🕳️ Der Stille Horizont"
 		elif sid == 1:
 			short_lbl = "Perseus-Rand"
 		elif sid == 2:
-			short_lbl = "🌍 Sol"
-		elif sid == 3:
-			short_lbl = "🏜️ Canopus (Arrakis)"
-		elif sid == 4:
-			short_lbl = "🌊 Solaris"
+			short_lbl = "🌍 Sol (Erde)"
+		elif sid == 104:
+			short_lbl = "🌪️ Valeria-Notruf"
+		elif sid == 120:
+			short_lbl = "♻️ Big Trash (Anleiter)"
+		elif sid == 142:
+			short_lbl = "🌿 Veridia (Qahwun-Labor)"
+		elif sid == 165:
+			short_lbl = "☀️ Helios-Falle (Mönch)"
 
-		var blob: String = ("#%d %d %s %s %s %s" % [
-			sid, sid, sname, sec_name, star_type, " ".join(p_names)
+		var blob: String = ("#%d %d %s %s %s %s %s" % [
+			sid, sid, sname, sec_name, star_type, story_anchor, " ".join(p_names)
 		]).to_lower()
 
 		var entry: Dictionary = {
@@ -1025,6 +1061,7 @@ func _ensure_galaxy_cache() -> void:
 			"sector_id": sec_id,
 			"sector_name": sec_name,
 			"x": wx,
+			"y": wy,
 			"z": wz,
 			"star_type": star_type,
 			"color": star_col,
@@ -1033,6 +1070,9 @@ func _ensure_galaxy_cache() -> void:
 			"is_depot": is_depot,
 			"is_core_anchor": is_core_anchor,
 			"is_lore": is_lore,
+			"story_anchor": story_anchor,
+			"trash_density": trash_density,
+			"vorakith_stripped": vorakith_stripped,
 			"search_blob": blob
 		}
 		galaxy_entries.append(entry)
@@ -1079,17 +1119,19 @@ func _refresh_galaxy_map_list(preserve_selection: bool = true) -> void:
 			continue
 		elif filter_mode == 3 and not (is_lore or is_visited or sid == cur_id):
 			continue
-		elif filter_mode == 4 and sec_id != "sector_core":
+		elif filter_mode == 4 and sec_id != "region_big_trash":
 			continue
-		elif filter_mode == 5 and sec_id != "sector_mid_rim":
+		elif filter_mode == 5 and sec_id != "region_jann_imperium":
 			continue
-		elif filter_mode == 6 and sec_id != "sector_outer_rim":
+		elif filter_mode == 6 and sec_id != "region_vorakith":
 			continue
-		elif filter_mode == 7 and not is_visited:
+		elif filter_mode == 7 and sec_id != "region_event_horizon":
+			continue
+		elif filter_mode == 8 and not is_visited:
 			continue
 
 		visible_ids[sid] = true
-		if filter_mode == 0 and query == "" and (sid == cur_id or bool(e.get("is_depot", false)) or sid in [0, 1, 2, 3, 4]):
+		if filter_mode == 0 and query == "" and (sid == cur_id or bool(e.get("is_depot", false)) or is_lore):
 			pinned_top.append(e)
 		else:
 			rest_matches.append(e)

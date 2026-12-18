@@ -755,21 +755,42 @@ func _spawn_derelict_wrecks(sys_id: int, belt_radius: float) -> void:
 	if not procedural_container:
 		return
 
+	var cur_sys: Dictionary = {}
+	if not Engine.is_editor_hint():
+		cur_sys = GameState.get_system_by_id(sys_id)
+	var trash_density: float = float(cur_sys.get("trashDensity", 0.0))
+
 	var rng := RandomNumberGenerator.new()
 	rng.seed = int(sys_id * 13337 + 91)
 	var wreck_count: int = 1 if (sys_id == 1 or rng.randf() < 0.78) else 2
+	if trash_density >= 0.85:
+		wreck_count = 9
+	elif trash_density >= 0.55:
+		wreck_count = 6
+	elif trash_density >= 0.25:
+		wreck_count = 4
+
 	var wreck_titles: Array[String] = [
 		"Frachter-Wrack 'Al-Qāfila'",
 		"Aufgegebenes Prospektoren-Schiff",
 		"Zerschmetterte Forschungs-Korvette",
 		"Altes Kolonial-Versorgungswrack"
 	]
+	if trash_density >= 0.35:
+		wreck_titles = [
+			"INSAN-Schrottcontainer (Big Trash)",
+			"Ausgeschlachtetes Jann-Frachtschiff",
+			"Verbeulter Satelliten-Verbund",
+			"Vorläufer-Schrottfragment",
+			"Zerborstener Schlepper-Rumpf",
+			"Altmetall-Hülle (ReClaim-9)"
+		]
 
 	for w_idx in range(wreck_count):
 		var w_key: String = "wreck_%d_%d" % [sys_id, w_idx]
 		var already_salvaged: bool = not Engine.is_editor_hint() and GameState.is_wreck_salvaged(w_key)
-		var ang: float = deg_to_rad(32.0 + float(w_idx) * 165.0 + float((sys_id * 47) % 120))
-		var rad: float = belt_radius + (-8.0 if w_idx == 0 else 14.0)
+		var ang: float = (float(w_idx) / float(max(1, wreck_count))) * TAU + deg_to_rad(32.0 + float((sys_id * 47) % 120))
+		var rad: float = belt_radius + rng.randf_range(-24.0, 26.0)
 		if sys_id == 1 and w_idx == 0:
 			# Place the starter system wreck reasonably close to the first planet & belt so player spots it early!
 			ang = deg_to_rad(62.0)
@@ -1297,40 +1318,137 @@ func _create_trajectory_ribbon_node(node_name: String, add_blend: bool = true) -
 
 func _ensure_trajectory_visuals() -> void:
 	if not trajectory_mesh_inst or not is_instance_valid(trajectory_mesh_inst):
-		var pair_main: Array = _create_trajectory_ribbon_node("TrajectoryPredictionRibbon", true)
+		# Use standard alpha blending (add_blend = false) so it reads as a crisp HUD guide, not a laser beam
+		var pair_main: Array = _create_trajectory_ribbon_node("TrajectoryPredictionRibbon", false)
 		trajectory_mesh_inst = pair_main[0] as MeshInstance3D
 		trajectory_imm_mesh = pair_main[1] as ImmediateMesh
 
-func _draw_ribbon_strip(inst: MeshInstance3D, imm: ImmediateMesh, points: Array[Vector3], colors: Array[Color], half_width: float) -> void:
+func _sample_polyline_at_dist(points: Array[Vector3], colors: Array[Color], cum_dists: Array[float], target_d: float) -> Dictionary:
+	var n: int = points.size()
+	if n < 2:
+		return {}
+	var d_clamped: float = clamp(target_d, 0.0, cum_dists[n - 1])
+	for i in range(n - 1):
+		var d0: float = cum_dists[i]
+		var d1: float = cum_dists[i + 1]
+		if d_clamped <= d1 or i == n - 2:
+			var seg_len: float = max(0.0001, d1 - d0)
+			var f: float = clamp((d_clamped - d0) / seg_len, 0.0, 1.0)
+			var pos: Vector3 = points[i].lerp(points[i + 1], f)
+			var col: Color = colors[i].lerp(colors[i + 1], f)
+			var dir_v: Vector3 = points[i + 1] - points[i]
+			dir_v.y = 0.0
+			var fwd: Vector3 = dir_v.normalized() if dir_v.length_squared() > 0.0001 else Vector3(1.0, 0.0, 0.0)
+			return {"pos": pos, "col": col, "fwd": fwd}
+	return {}
+
+func _emit_quad_tri(imm: ImmediateMesh, p0: Vector3, p1: Vector3, p2: Vector3, p3: Vector3, col: Color) -> void:
+	imm.surface_set_color(col)
+	imm.surface_add_vertex(p0)
+	imm.surface_set_color(col)
+	imm.surface_add_vertex(p1)
+	imm.surface_set_color(col)
+	imm.surface_add_vertex(p2)
+
+	imm.surface_set_color(col)
+	imm.surface_add_vertex(p0)
+	imm.surface_set_color(col)
+	imm.surface_add_vertex(p2)
+	imm.surface_set_color(col)
+	imm.surface_add_vertex(p3)
+
+func _draw_dashed_nav_course(inst: MeshInstance3D, imm: ImmediateMesh, points: Array[Vector3], colors: Array[Color]) -> void:
 	if not inst or not imm:
 		return
 	if points.size() < 2 or points.size() != colors.size():
 		inst.visible = false
 		return
 
+	var cum_dists: Array[float] = [0.0]
+	var total_len: float = 0.0
+	for i in range(1, points.size()):
+		total_len += points[i - 1].distance_to(points[i])
+		cum_dists.append(total_len)
+
+	var lead_gap: float = 3.6
+	var max_draw_len: float = min(total_len, 38.0)
+	if max_draw_len <= lead_gap + 1.2:
+		inst.visible = false
+		return
+
+	var usable_span: float = max(1.0, max_draw_len - lead_gap)
+	var dash_len: float = 1.65
+	var gap_len: float = 1.45
+	var stride: float = dash_len + gap_len
+	var half_w: float = 0.095
+	var chevron_spacing: float = 6.2
+
 	imm.clear_surfaces()
-	imm.surface_begin(Mesh.PRIMITIVE_TRIANGLE_STRIP)
-	var last_side := Vector3(half_width, 0.0, 0.0)
-	var count: int = points.size()
-	for i in range(count):
-		var dir: Vector3
-		if i < count - 1:
-			dir = points[i + 1] - points[i]
-		else:
-			dir = points[i] - points[i - 1]
-		dir.y = 0.0
-		var side: Vector3 = last_side
-		if dir.length_squared() > 0.0001:
-			var n_dir: Vector3 = dir.normalized()
-			side = Vector3(-n_dir.z, 0.0, n_dir.x) * half_width
-			last_side = side
-		var col: Color = colors[i]
-		imm.surface_set_color(col)
-		imm.surface_add_vertex(points[i] - side)
-		imm.surface_set_color(col)
-		imm.surface_add_vertex(points[i] + side)
+	imm.surface_begin(Mesh.PRIMITIVE_TRIANGLES)
+	var has_geo: bool = false
+
+	# 1. Crisp dashed segments along the curved trajectory
+	var d_cur: float = lead_gap
+	while d_cur < max_draw_len - 0.35:
+		var d_end: float = min(d_cur + dash_len, max_draw_len)
+		var s0: Dictionary = _sample_polyline_at_dist(points, colors, cum_dists, d_cur)
+		var s1: Dictionary = _sample_polyline_at_dist(points, colors, cum_dists, d_end)
+		if not s0.is_empty() and not s1.is_empty():
+			var p0: Vector3 = s0["pos"] as Vector3
+			var p1: Vector3 = s1["pos"] as Vector3
+			var f0: Vector3 = s0["fwd"] as Vector3
+			var f1: Vector3 = s1["fwd"] as Vector3
+			var side0 := Vector3(-f0.z, 0.0, f0.x) * half_w
+			var side1 := Vector3(-f1.z, 0.0, f1.x) * half_w
+
+			var u_mid: float = clamp(((d_cur + d_end) * 0.5 - lead_gap) / usable_span, 0.0, 1.0)
+			var fade_in: float = clamp((d_cur - lead_gap) / 2.2, 0.25, 1.0)
+			var fade_out: float = (1.0 - u_mid) * (1.0 - u_mid * 0.45)
+			var base_col: Color = s0["col"] as Color
+			var col := Color(base_col.r, base_col.g, base_col.b, clamp(base_col.a * fade_in * fade_out, 0.0, 0.72))
+
+			_emit_quad_tri(imm, p0 - side0, p0 + side0, p1 + side1, p1 - side1, col)
+			has_geo = true
+		d_cur += stride
+
+	# 2. Directional Chevron Arrows ('›  ›  ›') so the course direction reads instantly as a HUD aid
+	var chev_d: float = lead_gap + 2.8
+	while chev_d < max_draw_len - 1.2:
+		var sc: Dictionary = _sample_polyline_at_dist(points, colors, cum_dists, chev_d)
+		if not sc.is_empty():
+			var tip: Vector3 = sc["pos"] as Vector3
+			var fwd: Vector3 = sc["fwd"] as Vector3
+			var right := Vector3(-fwd.z, 0.0, fwd.x)
+
+			var u_c: float = clamp((chev_d - lead_gap) / usable_span, 0.0, 1.0)
+			var fade_out_c: float = (1.0 - u_c) * (1.0 - u_c * 0.35)
+			var base_c: Color = sc["col"] as Color
+			var c_col := Color(
+				min(1.0, base_c.r + 0.12),
+				min(1.0, base_c.g + 0.08),
+				min(1.0, base_c.b + 0.05),
+				clamp(base_c.a * 1.18 * fade_out_c, 0.0, 0.85)
+			)
+
+			var wing_back: float = 0.72
+			var wing_spread: float = 0.52
+			var thick: float = 0.105
+
+			# Left wing of chevron
+			var l_outer: Vector3 = tip - fwd * wing_back - right * wing_spread
+			var l_inner: Vector3 = l_outer + fwd * (thick * 1.55)
+			var tip_inner: Vector3 = tip - fwd * (thick * 1.55)
+			_emit_quad_tri(imm, tip, tip_inner, l_inner, l_outer, c_col)
+
+			# Right wing of chevron
+			var r_outer: Vector3 = tip - fwd * wing_back + right * wing_spread
+			var r_inner: Vector3 = r_outer + fwd * (thick * 1.55)
+			_emit_quad_tri(imm, tip, r_outer, r_inner, tip_inner, c_col)
+			has_geo = true
+		chev_d += chevron_spacing
+
 	imm.surface_end()
-	inst.visible = true
+	inst.visible = has_geo
 
 func _update_trajectory_prediction() -> void:
 	_ensure_trajectory_visuals()
@@ -1396,12 +1514,12 @@ func _update_trajectory_prediction() -> void:
 		if any_repel and sim_vel.length() < 1.2:
 			break
 
-	if total_path_len < 0.8:
+	if total_path_len < 4.2:
 		if trajectory_mesh_inst:
 			trajectory_mesh_inst.visible = false
 		return
 
-	_draw_ribbon_strip(trajectory_mesh_inst, trajectory_imm_mesh, traj_pts, traj_cols, 0.08)
+	_draw_dashed_nav_course(trajectory_mesh_inst, trajectory_imm_mesh, traj_pts, traj_cols)
 
 func _spawn_energy_beam(from_pos: Vector3, to_pos: Vector3, beam_color: Color, duration: float = 0.55) -> void:
 	var diff: Vector3 = to_pos - from_pos

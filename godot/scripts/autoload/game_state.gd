@@ -72,13 +72,68 @@ var voyager_liberated: bool = false
 var ftue_step: int = 1
 var combat_kills: int = 0
 
-# --- Navigation & Universe ---
+# --- Navigation & Universe (Sektor 1: Lokaler Orion-/Perseus-Sektor) ---
+var current_sector_index: int = 1
+var current_sector_title: String = "Sektor 1: Lokaler Orion-/Perseus-Sektor"
 var universe_data: Dictionary = {}
 var systems: Array = []
 var current_system_id: int = 1 # Guaranteed start in Perseus-Rand (System 1)
 var visited_system_ids: Array[int] = [1]
 var locked_target: Node3D = null
 var nearest_interactable: Node3D = null
+
+const SECTOR_ONE_REGIONS: Array[Dictionary] = [
+	{
+		"id": "region_perseus_insan",
+		"name": "Perseus-Rand & INSAN-Zone",
+		"short_name": "INSAN-Zone",
+		"x": -145.0,
+		"z": 115.0,
+		"radius": 105.0,
+		"color": Color(1.0, 0.66, 0.18),
+		"desc": "Äußerer Randsektor mit autonomen INSAN-Abschleppdrohnen & Bergungswerften."
+	},
+	{
+		"id": "region_jann_imperium",
+		"name": "Jann-Imperium (Sol-Sektor)",
+		"short_name": "Jann-Imperium",
+		"x": -120.0,
+		"z": -135.0,
+		"radius": 115.0,
+		"color": Color(0.24, 0.76, 1.0),
+		"desc": "18 menschliche Kolonien rund um die von Weltraumschrott verdunkelte Erde (Sol)."
+	},
+	{
+		"id": "region_big_trash",
+		"name": "Big Trash (Schrottcluster)",
+		"short_name": "BIG TRASH",
+		"x": 118.0,
+		"z": 118.0,
+		"radius": 124.0,
+		"color": Color(0.96, 0.76, 0.24),
+		"desc": "Mehrere Lichtjahre großer Müllcluster aus Wracks, INSAN-Schrott & Vorläufer-Relikten."
+	},
+	{
+		"id": "region_vorakith",
+		"name": "Vora'kith-Weidegründe",
+		"short_name": "Vora'kith-Sektor",
+		"x": 158.0,
+		"z": -82.0,
+		"radius": 112.0,
+		"color": Color(0.28, 0.94, 0.50),
+		"desc": "Kahlgefressene Klasse-M-Welten, Gen-Botanik-Stationen & Qahwun-/Herbizid-Labore."
+	},
+	{
+		"id": "region_event_horizon",
+		"name": "Sternenfriedhof (Ereignishorizont)",
+		"short_name": "Sternenfriedhof",
+		"x": 22.0,
+		"z": -268.0,
+		"radius": 92.0,
+		"color": Color(0.72, 0.36, 1.0),
+		"desc": "Dunkler Friedhof aus Braunen/Weißen Zwergen rund um das einzige Schwarze Loch in Sektor 1."
+	}
+]
 
 # --- Core Loop Registries (Scan, Depletion, Wrecks & Dossiers) ---
 var scanned_planets: Dictionary = {}   # planet_key -> bool
@@ -635,20 +690,123 @@ func load_ising_data() -> void:
 				ising_dataset = parsed
 
 func ensure_lore_systems() -> void:
-	var has_insan_depot := false
-	for i in range(systems.size()):
-		var sys: Dictionary = systems[i]
-		var sid: int = int(sys.get("id", -1))
-		if sid == 1:
+	# Curate Sector 1: Lokaler Orion-/Perseus-Sektor (~180 Star Systems) from the loaded templates
+	# with real nearby stars (Jann-Imperium), prominent Big Trash cluster, Vora'kith grazing worlds,
+	# and 1 single pilgrimage Black Hole inside the dark Star Graveyard.
+	var target_count: int = min(180, systems.size())
+	if target_count <= 0:
+		return
+
+	var sector_systems: Array = []
+	for i in range(target_count):
+		var raw_sys: Dictionary = (systems[i] as Dictionary).duplicate(true)
+		sector_systems.append(raw_sys)
+
+	var rng := RandomNumberGenerator.new()
+	rng.seed = 20261214
+
+	# Curated real neighbor stars for the Jann-Imperium (18 colonies including Sol)
+	var jann_colonies: Array[Dictionary] = [
+		{"name": "Sol (Erde)", "x": -118.0, "z": -142.0, "star_type": "Yellow Dwarf", "star_col": "0xfde047", "is_sol": true},
+		{"name": "Alpha Centauri", "x": -92.0, "z": -125.0, "star_type": "Yellow Dwarf", "star_col": "0xfef08a"},
+		{"name": "Sirius", "x": -146.0, "z": -118.0, "star_type": "Blue-White Main Sequence", "star_col": "0xbae6fd"},
+		{"name": "Barnards Stern", "x": -102.0, "z": -172.0, "star_type": "Red Dwarf", "star_col": "0xf87171"},
+		{"name": "Tau Ceti", "x": -78.0, "z": -160.0, "star_type": "Yellow Dwarf", "star_col": "0xfcd34d"},
+		{"name": "Epsilon Eridani", "x": -155.0, "z": -165.0, "star_type": "Orange Dwarf", "star_col": "0xfb923c"},
+		{"name": "Procyon", "x": -168.0, "z": -132.0, "star_type": "White Subgiant", "star_col": "0xf8fafc"},
+		{"name": "Vega", "x": -132.0, "z": -85.0, "star_type": "Blue-White Main Sequence", "star_col": "0x93c5fd"},
+		{"name": "Altair", "x": -84.0, "z": -96.0, "star_type": "White Main Sequence", "star_col": "0xe0f2fe"},
+		{"name": "Wolf 359", "x": -142.0, "z": -192.0, "star_type": "Red Dwarf", "star_col": "0xef4444"},
+		{"name": "Ross 128", "x": -65.0, "z": -134.0, "star_type": "Red Dwarf", "star_col": "0xfb7185"},
+		{"name": "Lalande 21185", "x": -182.0, "z": -155.0, "star_type": "Red Dwarf", "star_col": "0xf87171"},
+		{"name": "61 Cygni", "x": -105.0, "z": -205.0, "star_type": "Orange Binary", "star_col": "0xf97316"},
+		{"name": "Lacaille 9352", "x": -178.0, "z": -98.0, "star_type": "Red Dwarf", "star_col": "0xfca5a5"},
+		{"name": "Luyten 726-8", "x": -62.0, "z": -186.0, "star_type": "Red Dwarf", "star_col": "0xf87171"},
+		{"name": "Gliese 581", "x": -125.0, "z": -220.0, "star_type": "Red Dwarf", "star_col": "0xfb7185"},
+		{"name": "Neu-Kairo (GNN-Relais)", "x": -52.0, "z": -108.0, "star_type": "Yellow Dwarf", "star_col": "0xfde047"},
+		{"name": "Ceres-9 Menagerie-Sektor", "x": -192.0, "z": -62.0, "star_type": "Orange Dwarf", "star_col": "0xfdba74"}
+	]
+
+	var big_trash_names: Array[String] = [
+		"Schrott-Ring Ost", "Kielwasser-Halde", "Rostnebel-7", "Trümmerfeld IX", "INSAN-Abladeplatz Nord",
+		"Wrack-Archipel", "Kabel-Drift", "Altmetall-Gürtel", "Sektor-Deponie 4", "Platin-Halde",
+		"Frachter-Friedhof", "Satelliten-Wirbel", "Schrott-Katarakt", "Bergungsfeld Theta", "Metall-Sturm",
+		"Zeta-Abfallstrom", "Rumpf-Korridor", "Stahl-Düne", "Sondenschwarm-Endlager", "Hüllen-Labyrinth",
+		"Reaktor-Halde", "Kran-Station Null", "Vorläufer-Schutt", "Spanten-Feld", "Kessel-Drift", "Müll-Horizont"
+	]
+
+	var vorakith_names: Array[String] = [
+		"Kahlschlag-Prime", "Stumpf-Welt IV", "Dürre-Krone", "Knospen-Rand", "Botanik-Kuppel 3",
+		"Herbizid-Sperrzone A", "Laub-Leere", "Wurzel-Stille", "Chlorophyll-Null", "Grün-Asche",
+		"Vora-Weide Nord", "Saat-Refugium", "Qahwun-Plantage 7", "Pollen-Sturm", "Sporen-Sektor",
+		"Kahl-M-19", "Kaffee-Orbit", "Frucht-Bruch", "Blatt-Verlust", "Öko-Narbe",
+		"Treibhaus-Station II", "Keim-Grenzland", "Gift-Nebel Süd", "Myzel-Ring", "Nektar-Drift"
+	]
+
+	var graveyard_names: Array[String] = [
+		"Asche-Zwerg I", "Kaltstern-Bogen", "Stiller Weißer", "Dunkel-Pilgerpfad", "Horizont-Wacht",
+		"Schatten-Orbit", "Erloschene Krone", "Graviton-Schwelle", "Nacht-Relikt", "Bleichstern-9",
+		"Kühle Singularität", "Staub-Mönch", "Ruhe-Sektor", "Dämmer-Anker"
+	]
+
+	var jann_idx: int = 1 # 0 is Sol -> ID 2
+	var trash_idx: int = 0
+	var vora_idx: int = 0
+	var grave_idx: int = 0
+
+	for i in range(sector_systems.size()):
+		var sys: Dictionary = sector_systems[i]
+		var sid: int = int(sys.get("id", i))
+		sys["id"] = sid
+		sys["trashDensity"] = 0.0
+		sys["vorakithStripped"] = false
+		sys["isBlackHole"] = false
+		sys["isCoreAnchor"] = false
+		sys["isInsanDepot"] = false
+		sys["storyAnchor"] = ""
+		sys["y"] = rng.randf_range(-58.0, 58.0)
+
+		if sid == 0:
+			# The ONLY stellar Black Hole in Sector 1 (Pilgrimage Shrine of Children of Event Horizon)
+			sys["name"] = "Der Stille Horizont (Schwarzes Loch)"
+			sys["sectorId"] = "region_event_horizon"
+			sys["sectorName"] = "Sternenfriedhof (Ereignishorizont)"
+			sys["x"] = 22.0
+			sys["y"] = -28.0
+			sys["z"] = -278.0
+			sys["isCoreAnchor"] = true
+			sys["isBlackHole"] = true
+			sys["storyAnchor"] = "event_horizon_shrine"
+			sys["star"] = {"type": "Black Hole", "size": 16.0, "color": "0x7c3aed"}
+		elif sid == 1:
 			sys["name"] = "Perseus-Rand"
-			sys["sectorName"] = "Äußerer Spiralarm"
+			sys["sectorId"] = "region_perseus_insan"
+			sys["sectorName"] = "Perseus-Rand & INSAN-Zone"
+			sys["x"] = -195.0
+			sys["y"] = 18.0
+			sys["z"] = 145.0
+			sys["storyAnchor"] = "start"
+		elif sid == 2:
+			# Sol (Erde) - Kessler Syndrome Orbital Debris Belt!
+			sys["name"] = "Sol (Erde)"
+			sys["sectorId"] = "region_jann_imperium"
+			sys["sectorName"] = "Jann-Imperium (Sol-Sektor)"
+			sys["x"] = -118.0
+			sys["y"] = 0.0
+			sys["z"] = -142.0
+			sys["trashDensity"] = 0.85
+			sys["storyAnchor"] = "earth"
+			sys["star"] = {"type": "Yellow Dwarf", "size": 13.0, "color": "0xfde047"}
 		elif sid == 77:
 			sys["name"] = "INSAN-Verwahrstelle Zeta-9"
-			sys["sectorId"] = "sector_outer_rim"
-			sys["sectorName"] = "INSAN-Pfand- & Schrottwerft (Äußerer Rand)"
-			sys["x"] = 185.0
-			sys["z"] = 115.0
+			sys["sectorId"] = "region_perseus_insan"
+			sys["sectorName"] = "Perseus-Rand & INSAN-Zone"
+			sys["x"] = -75.0
+			sys["y"] = -14.0
+			sys["z"] = 95.0
+			sys["trashDensity"] = 0.45
 			sys["isInsanDepot"] = true
+			sys["storyAnchor"] = "insan_depot"
 			var pls: Array = sys.get("planets", [])
 			if pls.is_empty():
 				pls.append({
@@ -663,15 +821,173 @@ func ensure_lore_systems() -> void:
 					"species": {"hasSentient": false, "techLevel": "Spacefaring", "name": "INSAN-Bürokratie"}
 				})
 				sys["planets"] = pls
-			has_insan_depot = true
-		if sys.get("isInsanDepot", false) or String(sys.get("name", "")).contains("INSAN"):
-			has_insan_depot = true
+		elif sid == 104:
+			# Valeria's Gas-Giant Cloud-Diving Rescue System
+			sys["name"] = "Jovianischer Wirbel (Valeria-Notruf)"
+			sys["sectorId"] = "region_perseus_insan"
+			sys["sectorName"] = "Perseus-Rand & INSAN-Zone"
+			sys["x"] = -120.0
+			sys["y"] = 32.0
+			sys["z"] = 22.0
+			sys["storyAnchor"] = "valeria"
+			sys["star"] = {"type": "Orange Dwarf", "size": 12.0, "color": "0xfb923c"}
+			sys["planets"] = [
+				{
+					"name": "Sturmriese Boreas-IV",
+					"type": "Gas Giant",
+					"size": 7.6,
+					"distance": 24.0,
+					"color": "0xd97706",
+					"temp": "-135°C (Cloud-Diving-Zone)",
+					"atmos": "Superdichte Wasserstoff-Wirbel & Stratosphären-Böen",
+					"bio": "Aktives Cloud-Diving-Notrufsignal geortet (Valeria)"
+				},
+				{
+					"name": "Boreas-Beobachtungsfels",
+					"type": "Ice",
+					"size": 2.4,
+					"distance": 42.0,
+					"color": "0x93c5fd"
+				}
+			]
+		elif sid == 120:
+			# Big Trash Core — Recycling Organization & Der Anleiter
+			sys["name"] = "Big Trash Kern (ReClaim-9)"
+			sys["sectorId"] = "region_big_trash"
+			sys["sectorName"] = "Big Trash (Schrottcluster)"
+			sys["x"] = 122.0
+			sys["y"] = 24.0
+			sys["z"] = 124.0
+			sys["trashDensity"] = 1.0
+			sys["storyAnchor"] = "anleiter"
+			sys["star"] = {"type": "Orange Dwarf", "size": 11.5, "color": "0xf59e0b"}
+		elif sid == 142:
+			# Vora'kith Qahwun & Herbicide Research Station
+			sys["name"] = "Bio-Station Veridia (Qahwun-Labor)"
+			sys["sectorId"] = "region_vorakith"
+			sys["sectorName"] = "Vora'kith-Weidegründe"
+			sys["x"] = 164.0
+			sys["y"] = -22.0
+			sys["z"] = -84.0
+			sys["vorakithStripped"] = true
+			sys["storyAnchor"] = "vorakith"
+			sys["star"] = {"type": "Yellow Dwarf", "size": 12.0, "color": "0x86efac"}
+			sys["planets"] = [
+				{
+					"name": "Veridia-Prime (Kahlgefressen)",
+					"type": "Habitable",
+					"size": 4.2,
+					"distance": 26.0,
+					"color": "0x65a30d",
+					"temp": "+22°C (Öko-Notstand)",
+					"atmos": "Sauerstoff abfallend — 88% der Flora durch Vora'kith abgetragen",
+					"bio": "Fauna unberührt; Forschungsstation im Orbit (Herbizid- & Qahwun-Tests)"
+				},
+				{
+					"name": "Veridia-Botanikring",
+					"type": "Rocky",
+					"size": 2.6,
+					"distance": 44.0,
+					"color": "0x64748b"
+				}
+			]
+		elif sid == 165:
+			# Extremely bright Blue Supergiant — Stranded Children of Event Horizon Monk
+			sys["name"] = "Helios-Brennspiegel (Strahlungs-Falle)"
+			sys["sectorId"] = "region_event_horizon"
+			sys["sectorName"] = "Sternenfriedhof (Ereignishorizont)"
+			sys["x"] = -24.0
+			sys["y"] = 42.0
+			sys["z"] = -206.0
+			sys["storyAnchor"] = "monk"
+			sys["star"] = {"type": "Blue Supergiant", "size": 20.0, "color": "0x38bdf8"}
+		elif sid >= 3 and sid <= 19 and jann_idx < jann_colonies.size():
+			# Remaining 17 real neighbor stars of the Jann-Imperium
+			var col_def: Dictionary = jann_colonies[jann_idx]
+			jann_idx += 1
+			sys["name"] = str(col_def.get("name", "Jann-Kolonie"))
+			sys["sectorId"] = "region_jann_imperium"
+			sys["sectorName"] = "Jann-Imperium (Sol-Sektor)"
+			sys["x"] = float(col_def.get("x", -120.0))
+			sys["z"] = float(col_def.get("z", -135.0))
+			sys["star"] = {
+				"type": str(col_def.get("star_type", "Yellow Dwarf")),
+				"size": rng.randf_range(9.5, 13.5),
+				"color": str(col_def.get("star_col", "0xfde047"))
+			}
+		elif sid >= 20 and sid <= 45:
+			# Big Trash Cluster (~26 systems with rising trashDensity toward center (118, 118))
+			var ang_t: float = rng.randf() * TAU
+			var dist_t: float = sqrt(rng.randf()) * 116.0
+			var tx: float = 118.0 + cos(ang_t) * dist_t
+			var tz: float = 118.0 + sin(ang_t) * dist_t
+			var density: float = clamp(1.0 - (dist_t / 135.0), 0.35, 0.96)
+			sys["name"] = big_trash_names[trash_idx % big_trash_names.size()]
+			trash_idx += 1
+			sys["sectorId"] = "region_big_trash"
+			sys["sectorName"] = "Big Trash (Schrottcluster)"
+			sys["x"] = tx
+			sys["z"] = tz
+			sys["trashDensity"] = density
+		elif sid >= 46 and sid <= 70:
+			# Vora'kith Grazing Grounds (~25 systems)
+			var ang_v: float = rng.randf() * TAU
+			var dist_v: float = sqrt(rng.randf()) * 104.0
+			sys["name"] = vorakith_names[vora_idx % vorakith_names.size()]
+			vora_idx += 1
+			sys["sectorId"] = "region_vorakith"
+			sys["sectorName"] = "Vora'kith-Weidegründe"
+			sys["x"] = 158.0 + cos(ang_v) * dist_v
+			sys["z"] = -82.0 + sin(ang_v) * dist_v
+			sys["vorakithStripped"] = true
+		elif sid >= 71 and sid <= 88 and sid != 77:
+			# Perseus-Rand & INSAN-Zone (~17 systems around start & Zeta-9)
+			var ang_p: float = rng.randf() * TAU
+			var dist_p: float = rng.randf_range(26.0, 98.0)
+			sys["sectorId"] = "region_perseus_insan"
+			sys["sectorName"] = "Perseus-Rand & INSAN-Zone"
+			sys["x"] = -145.0 + cos(ang_p) * dist_p
+			sys["z"] = 115.0 + sin(ang_p) * dist_p
+			sys["trashDensity"] = 0.25 if dist_p < 55.0 else 0.10
+		elif sid >= 89 and sid <= 102:
+			# Dark Star Graveyard around the 1 Black Hole (Brown / White Dwarfs only — NO extra Black Holes!)
+			var ang_g: float = rng.randf() * TAU
+			var dist_g: float = rng.randf_range(24.0, 86.0)
+			sys["name"] = graveyard_names[grave_idx % graveyard_names.size()]
+			grave_idx += 1
+			sys["sectorId"] = "region_event_horizon"
+			sys["sectorName"] = "Sternenfriedhof (Ereignishorizont)"
+			sys["x"] = 22.0 + cos(ang_g) * dist_g
+			sys["z"] = -268.0 + sin(ang_g) * dist_g
+			var is_white_dwarf: bool = (grave_idx % 2 == 0)
+			sys["star"] = {
+				"type": "White Dwarf" if is_white_dwarf else "Brown Dwarf",
+				"size": 7.5 if is_white_dwarf else 8.5,
+				"color": "0xc4b5fd" if is_white_dwarf else "0x7f1d1d"
+			}
+		else:
+			# Open Orion Frontier bridging all 5 Lore Regions cleanly so jumps always connect
+			var fx: float = rng.randf_range(-295.0, 295.0)
+			var fz: float = rng.randf_range(-305.0, 255.0)
+			sys["sectorId"] = "region_frontier"
+			sys["sectorName"] = "Unkartierter Orion-Raum"
+			sys["x"] = fx
+			sys["z"] = fz
+			# Gradual trash spill near Big Trash border!
+			var dist_trash: float = Vector2(fx, fz).distance_to(Vector2(118.0, 118.0))
+			if dist_trash < 170.0:
+				sys["trashDensity"] = clamp(0.45 * (1.0 - (dist_trash - 115.0) / 55.0), 0.15, 0.40)
 
-	if not has_insan_depot and systems.size() > 6:
-		var depot_sys: Dictionary = systems[min(6, systems.size() - 1)]
-		depot_sys["name"] = "INSAN-Verwahrstelle Zeta-9"
-		depot_sys["sectorName"] = "INSAN-Pfand- & Schrottwerft"
-		depot_sys["isInsanDepot"] = true
+		# Ensure no accidental extra Black Holes anywhere except ID 0
+		if sid != 0 and typeof(sys.get("star")) == TYPE_DICTIONARY:
+			var st: Dictionary = sys["star"]
+			if str(st.get("type", "")).to_lower().contains("black hole"):
+				st["type"] = "Red Dwarf"
+				st["color"] = "0xf87171"
+
+		sector_systems[i] = sys
+
+	systems = sector_systems
 
 func get_current_system() -> Dictionary:
 	for sys in systems:
@@ -774,15 +1090,25 @@ func get_or_create_planet_dossier(planet_key: String, p_data: Dictionary, is_moo
 	var is_extreme_temp: bool = (temp_c > 58.0 or temp_c < -75.0) and p_type != "Vorläufer-Konstrukt"
 	var can_support_outpost: bool = (not is_moon) and (p_type in ["Rocky", "Desert"]) and (not is_extreme_temp) and (h % 4 == 0)
 
+	var cur_sys_for_dossier: Dictionary = get_current_system()
+	var is_vorakith_region: bool = bool(cur_sys_for_dossier.get("vorakithStripped", false))
+	var sys_trash_density: float = float(cur_sys_for_dossier.get("trashDensity", 0.0))
+
 	if bio == "":
 		if p_type == "Habitable":
-			bio = "Biolumineszierendes Xeno-Ökosystem & intelligente Signale"
+			if is_vorakith_region:
+				var stripped_pct: int = 76 + (h % 19)
+				bio = "⚠️ Vora'kith-Kahlschlag: %d%% der Flora & Wälder abgetragen — Fauna völlig unberührt!" % stripped_pct
+			else:
+				bio = "Biolumineszierendes Xeno-Ökosystem & intelligente Signale"
 		elif can_support_outpost:
 			bio = "Abgeschirmte Oberflächen-Forschungsstation (Kuppelsiedlung)"
 		elif p_type == "Gas Giant":
 			bio = "Schwebende Aero-Plankton-Kolonien" if (h % 3 == 0) else "Keine festen Bio-Signaturen"
 		else:
 			bio = "Extremophile Kristall-Flechten" if (h % 2 == 0) else "Steriles Mineralgestein"
+	if sys_trash_density >= 0.75 and not is_moon and not bio.contains("Schrott"):
+		bio += "  •  🛰️ Extrem dichter Orbital-Schrottgürtel"
 
 	var tech_level: String = ""
 	var raw_sp = p_data.get("species", null)
